@@ -127,6 +127,10 @@ Algunas reglas de negocio vienen de experiencias de candidatos publicadas en AWS
 
 Este material **no es oficial**: no está afiliado a Amazon Web Services ni avalado por AWS. **No contiene preguntas reales del examen**; los escenarios son de práctica y están escritos a partir de la documentación pública. AWS, Amazon Bedrock, Amazon SageMaker y los demás nombres de servicios son marcas de Amazon.com, Inc. o sus afiliadas. Los audios se generaron con voces sintéticas.
 
+Este es un proyecto personal del autor, realizado a título individual. Las opiniones y el contenido son propios y no representan la posición de Amazon Web Services ni de Amazon.com, Inc.; el autor no habla en nombre de AWS. No incluye información confidencial ni interna de AWS. Para información oficial y vigente, consulta la [guía del examen](https://docs.aws.amazon.com/aws-certification/latest/ai-business-strategist-01/ai-business-strategist-01.html) y la documentación de AWS.
+
+*Personal project by the author, in an individual capacity. Views and content are the author's own and do not represent AWS or Amazon.com, Inc. Not an official AWS spokesperson. No confidential or internal AWS information is included.*
+
 ## Autor
 
 Hugo Mancini · AWS Certified AI Business Strategist
