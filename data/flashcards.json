@@ -1,0 +1,1529 @@
+{
+  "title": "AIB-C01 AWS Certified AI Business Strategist — flashcards (unofficial)",
+  "language": "es",
+  "decks": [
+    {
+      "id": "EX",
+      "name": "Formato y estrategia de examen"
+    },
+    {
+      "id": "D1",
+      "name": "D1 · AI Fundamentals and Literacy"
+    },
+    {
+      "id": "D2",
+      "name": "D2 · AI Strategy and Business Value"
+    },
+    {
+      "id": "D3",
+      "name": "D3 · AI Governance and Responsible AI"
+    },
+    {
+      "id": "D4",
+      "name": "D4 · Readiness, Leadership and Transformation"
+    },
+    {
+      "id": "CAF",
+      "name": "AWS CAF for AI"
+    },
+    {
+      "id": "WAL",
+      "name": "Well-Architected GenAI y ML Lens"
+    },
+    {
+      "id": "RAI",
+      "name": "Responsible AI (dimensiones y controles)"
+    },
+    {
+      "id": "SRV",
+      "name": "Servicios AWS a nivel negocio"
+    }
+  ],
+  "sources": {
+    "guia": {
+      "title": "Exam guide AIB-C01",
+      "url": "https://docs.aws.amazon.com/aws-certification/latest/ai-business-strategist-01/ai-business-strategist-01.html"
+    },
+    "d1": {
+      "title": "Exam guide – Domain 1",
+      "url": "https://docs.aws.amazon.com/aws-certification/latest/ai-business-strategist-01/ai-business-strategist-01-domain1.html"
+    },
+    "d2": {
+      "title": "Exam guide – Domain 2",
+      "url": "https://docs.aws.amazon.com/aws-certification/latest/ai-business-strategist-01/ai-business-strategist-01-domain2.html"
+    },
+    "d3": {
+      "title": "Exam guide – Domain 3",
+      "url": "https://docs.aws.amazon.com/aws-certification/latest/ai-business-strategist-01/ai-business-strategist-01-domain3.html"
+    },
+    "d4": {
+      "title": "Exam guide – Domain 4",
+      "url": "https://docs.aws.amazon.com/aws-certification/latest/ai-business-strategist-01/ai-business-strategist-01-domain4.html"
+    },
+    "cert": {
+      "title": "Página de la certificación",
+      "url": "https://aws.amazon.com/certification/certified-ai-business-strategist/"
+    },
+    "caf": {
+      "title": "Whitepaper AWS CAF-AI",
+      "url": "https://docs.aws.amazon.com/whitepapers/latest/aws-caf-for-ai/aws-caf-for-ai.html"
+    },
+    "cafcap": {
+      "title": "CAF-AI – Foundational capabilities",
+      "url": "https://docs.aws.amazon.com/whitepapers/latest/aws-caf-for-ai/foundational-ai-capabilities.html"
+    },
+    "cafj": {
+      "title": "CAF-AI – AI transformation journey",
+      "url": "https://docs.aws.amazon.com/whitepapers/latest/aws-caf-for-ai/your-ai-transformation-journey.html"
+    },
+    "cafg": {
+      "title": "CAF-AI – Governance perspective",
+      "url": "https://docs.aws.amazon.com/whitepapers/latest/aws-caf-for-ai/governance-perspective-managing-an-aiml-driven-organization.html"
+    },
+    "cafb": {
+      "title": "CAF-AI – Business perspective",
+      "url": "https://docs.aws.amazon.com/whitepapers/latest/aws-caf-for-ai/business-perspective-the-ai-strategy-in-the-age-of-aiml.html"
+    },
+    "cafp": {
+      "title": "CAF-AI – People perspective",
+      "url": "https://docs.aws.amazon.com/whitepapers/latest/aws-caf-for-ai/people-perspective-culture-and-change-towards-aiml-first.html"
+    },
+    "cafpl": {
+      "title": "CAF-AI – Platform perspective",
+      "url": "https://docs.aws.amazon.com/whitepapers/latest/aws-caf-for-ai/platform-perspective-infrastructure-for-and-applications-of-aiml.html"
+    },
+    "cafs": {
+      "title": "CAF-AI – Security perspective",
+      "url": "https://docs.aws.amazon.com/whitepapers/latest/aws-caf-for-ai/security-perspective-compliance-and-assurance-of-aiml-systems.html"
+    },
+    "cafo": {
+      "title": "CAF-AI – Operations perspective",
+      "url": "https://docs.aws.amazon.com/whitepapers/latest/aws-caf-for-ai/operations-perspective-health-and-availability-of-the-aiml-landscape.html"
+    },
+    "cafblog": {
+      "title": "AWS ML Blog – guías CAF-AI",
+      "url": "https://aws.amazon.com/blogs/machine-learning/aws-offers-new-artificial-intelligence-machine-learning-and-generative-ai-guides-to-plan-your-ai-strategy/"
+    },
+    "gl": {
+      "title": "WA Generative AI Lens – lifecycle",
+      "url": "https://docs.aws.amazon.com/wellarchitected/latest/generative-ai-lens/generative-ai-lifecycle.html"
+    },
+    "gldp": {
+      "title": "WA Generative AI Lens – design principles",
+      "url": "https://docs.aws.amazon.com/wellarchitected/latest/generative-ai-lens/design-principles.html"
+    },
+    "glops": {
+      "title": "WA Generative AI Lens – GENOPS05",
+      "url": "https://docs.aws.amazon.com/wellarchitected/latest/generative-ai-lens/genops05.html"
+    },
+    "glcost": {
+      "title": "WA Generative AI Lens – GENCOST03-BP01",
+      "url": "https://docs.aws.amazon.com/wellarchitected/latest/generative-ai-lens/gencost03-bp01.html"
+    },
+    "glmain": {
+      "title": "WA Generative AI Lens",
+      "url": "https://docs.aws.amazon.com/wellarchitected/latest/generative-ai-lens/generative-ai-lens.html"
+    },
+    "glrai": {
+      "title": "WA Generative AI Lens – Responsible AI",
+      "url": "https://docs.aws.amazon.com/wellarchitected/latest/generative-ai-lens/responsible-ai.html"
+    },
+    "ml": {
+      "title": "WA ML Lens – lifecycle",
+      "url": "https://docs.aws.amazon.com/wellarchitected/latest/machine-learning-lens/machine-learning-lifecycle.html"
+    },
+    "mlbg": {
+      "title": "WA ML Lens – Business goal identification",
+      "url": "https://docs.aws.amazon.com/wellarchitected/latest/machine-learning-lens/business-goal-identification.html"
+    },
+    "mlpf": {
+      "title": "WA ML Lens – ML problem framing",
+      "url": "https://docs.aws.amazon.com/wellarchitected/latest/machine-learning-lens/ml-problem-framing.html"
+    },
+    "mlbp": {
+      "title": "WA ML Lens – best practices por fase",
+      "url": "https://docs.aws.amazon.com/wellarchitected/latest/machine-learning-lens/best-practices-by-ml-lifecycle-phase.html"
+    },
+    "mlmain": {
+      "title": "WA Machine Learning Lens",
+      "url": "https://docs.aws.amazon.com/wellarchitected/latest/machine-learning-lens/machine-learning-lens.html"
+    },
+    "rai": {
+      "title": "AWS Responsible AI",
+      "url": "https://aws.amazon.com/ai/responsible-ai/"
+    },
+    "railens": {
+      "title": "Anuncio WA Responsible AI Lens",
+      "url": "https://aws.amazon.com/blogs/machine-learning/announcing-the-aws-well-architected-responsible-ai-lens/"
+    },
+    "spectrum": {
+      "title": "GenAI customization spectrum (AWS Blog)",
+      "url": "https://aws.amazon.com/blogs/machine-learning/the-generative-ai-customization-spectrum-from-prompt-engineering-to-custom-models-on-aws/"
+    },
+    "devto": {
+      "title": "How I Passed AIB-C01 (AWS Builders)",
+      "url": "https://dev.to/aws-builders/how-i-passed-aws-certified-ai-business-strategist-ab1-c01-beta-369o"
+    },
+    "pgroi": {
+      "title": "Prescriptive Guidance – Measuring success and ROI",
+      "url": "https://docs.aws.amazon.com/prescriptive-guidance/latest/agentic-ai-economics/measuring-success.html"
+    },
+    "pggov": {
+      "title": "Prescriptive Guidance – Governance models",
+      "url": "https://docs.aws.amazon.com/prescriptive-guidance/latest/governing-and-architecting-the-diversity-of-agentic-ai/governance-models.html"
+    },
+    "smops": {
+      "title": "SageMaker Studio admin – operating model",
+      "url": "https://docs.aws.amazon.com/whitepapers/latest/sagemaker-studio-admin-best-practices/operating-model.html"
+    },
+    "agentcore": {
+      "title": "Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/bedrock/agentcore/"
+    },
+    "k21": {
+      "title": "K21 Academy – AIB-C01",
+      "url": "https://k21academy.com/aws-aiml/aws-certified-ai-business-strategist-aib-c01"
+    },
+    "gen": {
+      "title": "Conocimiento general (no validado en fuente oficial)",
+      "url": ""
+    },
+    "pretest": {
+      "title": "Official Pretest AIB-C01 (AWS Skill Builder)",
+      "url": "https://skillbuilder.aws/learn/4RWJPR43TB/official-pretest-aws-certified-ai-business-strategist-aibc01--english/95NK9BHSXT"
+    },
+    "before": {
+      "title": "AWS Certification – Before Testing (ESL +30)",
+      "url": "https://aws.amazon.com/certification/policies/before-testing/"
+    },
+    "prepplan": {
+      "title": "Exam Prep Plan AIB-C01 (AWS Skill Builder)",
+      "url": "https://skillbuilder.aws/learning-plan/B8J6KKJ45C/exam-prep-plan--aws-certified-ai-business-strategist-aibc01--english/KQ8WMK8CTE"
+    }
+  },
+  "cards": [
+    {
+      "id": "EX-000",
+      "deck": "EX",
+      "type": "concept",
+      "question": "¿Cuál es el formato del examen AIB-C01?",
+      "answer": "- 85 preguntas: multiple choice y multiple response\n- Duración de la cita: 170 minutos\n- Extensión opcional ESL +30: 30 minutos extra si el inglés no es tu lengua materna\n- Centro Pearson VUE u online proctored\n- Inglés y japonés",
+      "tip": "Pide el ESL +30 ANTES de reservar: queda activo para todos tus exámenes futuros.",
+      "source": "cert"
+    },
+    {
+      "id": "EX-001",
+      "deck": "EX",
+      "type": "concept",
+      "question": "¿Cómo se puntúa el examen?",
+      "answer": "- Escala de 100 a 1.000; se aprueba con 700\n- Modelo compensatorio: no hace falta aprobar cada dominio, solo el total\n- Sin penalización por adivinar\n- Una pregunta sin responder cuenta como incorrecta",
+      "tip": "Nunca dejes preguntas en blanco.",
+      "source": "guia"
+    },
+    {
+      "id": "EX-002",
+      "deck": "EX",
+      "type": "concept",
+      "question": "¿Cómo funciona una pregunta multiple response?",
+      "answer": "Tiene 2 o más respuestas correctas entre 5 o más opciones. Hay que marcar TODAS las correctas para sumar el punto; no hay crédito parcial.",
+      "tip": "Lee el enunciado: suele decir \"Select TWO\" o \"Select THREE\".",
+      "source": "guia"
+    },
+    {
+      "id": "EX-003",
+      "deck": "EX",
+      "type": "list",
+      "question": "¿Cuánto pesa cada dominio?",
+      "answer": "- D1 AI Fundamentals and Literacy: 24%\n- D2 AI Strategy and Business Value Creation: 28%\n- D3 AI Governance and Responsible AI Leadership: 24%\n- D4 Business Readiness, Leadership, and AI Transformation: 24%",
+      "tip": "D2 es el más pesado (unas 24 de 85 preguntas). El 24% de D1 está confirmado en la guía; D2 a D4 vienen de fuentes secundarias.",
+      "source": "k21"
+    },
+    {
+      "id": "EX-004",
+      "deck": "EX",
+      "type": "trap",
+      "question": "¿Qué queda FUERA de scope del examen?",
+      "answer": "- Programar modelos o algoritmos\n- Ingeniería de datos o de features; preprocesar o etiquetar datos\n- Hyperparameter tuning y optimización de modelos\n- Construir pipelines o infraestructura de ML\n- Configurar o administrar servicios AWS\n- Operar sistemas en producción (debugging, troubleshooting)",
+      "tip": "Si una opción describe lo que haría un ingeniero, suele ser un distractor.",
+      "source": "guia"
+    },
+    {
+      "id": "EX-005",
+      "deck": "EX",
+      "type": "list",
+      "question": "¿Qué conocimiento de AWS conviene tener, a nivel estratégico?",
+      "answer": "- Amazon Bedrock: pricing tiers, Guardrails, Knowledge Bases\n- Amazon SageMaker AI: gestionado vs. a medida\n- Amazon Quick: asistentes de negocio\n- AWS CAF, modelo de responsabilidad compartida para AI, WA Responsible AI Lens\n- Modelos de precio (consumo, instancia, seat), Savings Plans, Pricing Calculator, Cost Explorer, AWS Marketplace",
+      "tip": "",
+      "source": "guia"
+    },
+    {
+      "id": "EX-006",
+      "deck": "EX",
+      "type": "concept",
+      "question": "¿Qué es el badge Early Adopter?",
+      "answer": "Un badge digital adicional para quienes obtengan la certificación antes del 15 de febrero de 2027.",
+      "tip": "",
+      "source": "cert"
+    },
+    {
+      "id": "EX-007",
+      "deck": "EX",
+      "type": "trap",
+      "question": "¿Cuál es la mentalidad ganadora para elegir respuestas?",
+      "answer": "Elegir la decisión que tomaría el estratega de negocio, no la tarea que ejecutaría un ingeniero. Pensar en este orden: resultado de negocio → factibilidad → presupuesto.",
+      "tip": "Entre dos opciones razonables, gana la que conecta con un resultado medible y con la gobernanza.",
+      "source": "guia"
+    },
+    {
+      "id": "EX-008",
+      "deck": "EX",
+      "type": "concept",
+      "question": "¿En qué se diferencia AIB-C01 de AI Practitioner (AIF-C01)?",
+      "answer": "AIB valida criterio de negocio y decisiones estratégicas; no evalúa conocimiento de servicios AWS. AI Practitioner valida conceptos de AI/ML/GenAI y los servicios de AI de AWS.",
+      "tip": "",
+      "source": "cert"
+    },
+    {
+      "id": "EX-N00",
+      "deck": "EX",
+      "type": "concept",
+      "question": "¿Qué es la extensión ESL +30 y cómo se pide?",
+      "answer": "30 minutos extra para quienes no tienen el inglés como lengua materna y rinden en inglés. Se pide una sola vez y aplica a todos los exámenes que reserves después:\n1. Entra a aws.training/Certification\n2. Go to your Account\n3. Request Exam Accommodations → Request Accommodation\n4. Accommodation Type: ESL +30 MINUTES\n5. Create",
+      "tip": "Tiene que estar aprobada antes de reservar el examen. Con la extensión, la cita pasa de 170 a 200 minutos.",
+      "source": "before"
+    },
+    {
+      "id": "EX-N01",
+      "deck": "EX",
+      "type": "concept",
+      "question": "¿Qué recursos oficiales conviene usar para validar que estás listo?",
+      "answer": "- Official Practice Question Set (20 preguntas): para calibrar el estilo de las preguntas\n- Official Pretest de AWS Skill Builder (45 preguntas, según candidatos): rendirlo como si fuera el examen, con tiempo y sin apuntes\n- AWS Exam Demo en Pearson VUE: para conocer la interfaz (flag, revisión)",
+      "tip": "Revisa la explicación de cada pregunta del pretest, también de las que acertaste: entender por qué cada distractor es incorrecto enseña tanto como la respuesta correcta.",
+      "source": "pretest"
+    },
+    {
+      "id": "EX-N02",
+      "deck": "EX",
+      "type": "concept",
+      "question": "¿Qué es un distractor?",
+      "answer": "Es una opción incorrecta diseñada para parecer correcta. En multiple choice hay 1 respuesta correcta y 3 distractores; en multiple response hay 2 o más correctas entre 5 o más opciones. Los distractores suelen ser plausibles: no son disparates, sino respuestas que fallan en algo concreto (el orden, el alcance, quién decide).",
+      "tip": "Elimina primero los distractores y después elige entre lo que queda.",
+      "source": "guia"
+    },
+    {
+      "id": "EX-N03",
+      "deck": "EX",
+      "type": "list",
+      "question": "¿Cuáles son los tipos de distractor más frecuentes en un examen de negocio?",
+      "answer": "1. La respuesta del ingeniero: configurar, entrenar, tunear, construir pipelines\n2. Correcta pero en el orden equivocado: tecnología antes que resultado, escalar antes de medir\n3. Verdadera pero no responde la pregunta: ignora el calificador (FIRST, MOST, BEST)\n4. Inacción o extremo: esperar, prohibir o cancelar sin dar alternativa\n5. Sunk cost: seguir porque ya se invirtió\n6. Sobredimensionada: fine-tuning o modelo propio cuando alcanza un prompt o RAG\n7. Gobernanza al final del proyecto",
+      "tip": "Si una opción es verdadera en general pero no resuelve la restricción del escenario, es un distractor.",
+      "source": "devto"
+    },
+    {
+      "id": "EX-N04",
+      "deck": "EX",
+      "type": "trap",
+      "question": "¿Qué cambia según el calificador de la pregunta (FIRST, MOST, BEST, Select TWO)?",
+      "answer": "- FIRST / NEXT: el paso que va antes de todo lo demás (definir el resultado, medir el baseline, evaluar readiness)\n- MOST cost-effective: lo más simple que cumple el requisito\n- BEST / MOST appropriate: la que equilibra valor, riesgo y gobernanza\n- Select TWO / THREE: hay que marcar todas las correctas; no hay crédito parcial",
+      "tip": "Lee la última oración primero: ahí está el calificador.",
+      "source": "guia"
+    },
+    {
+      "id": "D1-009",
+      "deck": "D1",
+      "type": "concept",
+      "question": "¿Cómo se relacionan AI, ML y GenAI?",
+      "answer": "- AI: campo amplio de sistemas que realizan tareas que requieren inteligencia humana\n- ML: subconjunto de AI que aprende patrones a partir de datos para predecir o clasificar\n- GenAI: subconjunto de ML (foundation models) que genera contenido nuevo: texto, imágenes, código",
+      "tip": "Son conjuntos anidados: GenAI ⊂ ML ⊂ AI.",
+      "source": "d1"
+    },
+    {
+      "id": "D1-010",
+      "deck": "D1",
+      "type": "concept",
+      "question": "Training vs. inference: ¿qué es cada uno y cómo impacta en costos?",
+      "answer": "- Training: el modelo aprende de datos históricos. Se paga al lanzar y en cada reentrenamiento.\n- Inference: el modelo ya entrenado genera predicciones o respuestas con datos nuevos. Se paga en cada uso, así que crece con la adopción.",
+      "tip": "En GenAI sobre FMs gestionados, casi todo el costo es inferencia.",
+      "source": "devto"
+    },
+    {
+      "id": "D1-011",
+      "deck": "D1",
+      "type": "concept",
+      "question": "¿Qué diferencia hay entre algoritmo y modelo?",
+      "answer": "- Algoritmo: el procedimiento o método de aprendizaje.\n- Modelo: el resultado del entrenamiento (algoritmo + datos), que hace las predicciones.",
+      "tip": "",
+      "source": "d1"
+    },
+    {
+      "id": "D1-012",
+      "deck": "D1",
+      "type": "concept",
+      "question": "Datos estructurados vs. no estructurados: ¿por qué importa?",
+      "answer": "- Estructurados: tablas con filas y columnas (ventas, CRM, ERP)\n- No estructurados: texto, emails, PDFs, imágenes, audio, video\nEl tipo de dato condiciona qué solución de AI sirve. GenAI se destaca con datos no estructurados.",
+      "tip": "",
+      "source": "d1"
+    },
+    {
+      "id": "D1-013",
+      "deck": "D1",
+      "type": "concept",
+      "question": "¿Por qué la calidad de los datos determina el resultado de la AI?",
+      "answer": "Garbage in, garbage out: datos incompletos, sesgados o desactualizados producen predicciones malas o sesgadas. Según el CAF-AI, si un modelo se estanca, mejorar los datos suele ser más fácil que rearquitecturar el modelo.",
+      "tip": "",
+      "source": "cafg"
+    },
+    {
+      "id": "D1-014",
+      "deck": "D1",
+      "type": "concept",
+      "question": "ISO/IEC 42001 vs. ISO/IEC 23053",
+      "answer": "- ISO/IEC 42001: estándar de sistema de gestión de AI (AIMS); certificable y orientado a la gobernanza organizacional\n- ISO/IEC 23053: marco para sistemas de AI que usan ML; aporta componentes, funciones y vocabulario común",
+      "tip": "Para recordarlo: 42001 es \"gestión\", como ISO 27001 en seguridad.",
+      "source": "d1"
+    },
+    {
+      "id": "D1-015",
+      "deck": "D1",
+      "type": "scenario",
+      "question": "Un proceso valida el formato de facturas con reglas fijas: la misma entrada siempre da la misma salida correcta. ¿AI o reglas?",
+      "answer": "Automatización basada en reglas. Es más barata, explicable y auditable. La AI conviene cuando hay variabilidad, patrones complejos o datos no estructurados.",
+      "tip": "\"Rule test\". Saber cuándo la AI NO es la solución es una skill explícita (2.1.4).",
+      "source": "devto"
+    },
+    {
+      "id": "D1-016",
+      "deck": "D1",
+      "type": "concept",
+      "question": "¿Qué distingue a un AI agent de un chatbot?",
+      "answer": "- Autonomía: planifica y ejecuta pasos hacia un objetivo\n- Tool use: llama APIs y sistemas para actuar\n- Comunicación agent-to-agent\n- Orquestación: un agente supervisor coordina a otros\nEl agente actúa; el chatbot solo responde.",
+      "tip": "",
+      "source": "d1"
+    },
+    {
+      "id": "D1-017",
+      "deck": "D1",
+      "type": "concept",
+      "question": "¿Qué es el model drift y cómo se gestiona?",
+      "answer": "Es la degradación del rendimiento cuando los datos o el contexto real cambian respecto del entrenamiento. Se gestiona con monitoreo continuo, métricas de performance, alertas y reentrenamiento.",
+      "tip": "Es un riesgo de confiabilidad (D3, 3.3.4) y una razón para planificar la operación desde el inicio.",
+      "source": "d1"
+    },
+    {
+      "id": "D1-018",
+      "deck": "D1",
+      "type": "concept",
+      "question": "¿Qué es shadow AI y cómo se mitiga?",
+      "answer": "Es el uso de herramientas de AI no aprobadas. Riesgos: fuga de datos, incumplimiento normativo, IP. Mitigación: clasificar las herramientas de forma transparente (approved / blocked / under evaluation) y ofrecer un camino aprobado.",
+      "tip": "Castigar no lo resuelve: primero hay que ofrecer una alternativa aprobada.",
+      "source": "d1"
+    },
+    {
+      "id": "D1-019",
+      "deck": "D1",
+      "type": "list",
+      "question": "Principios básicos de prompt engineering",
+      "answer": "- Instrucciones claras y específicas\n- Contexto y rol\n- Formato de salida esperado\n- Ejemplos (few-shot)\n- Restricciones y límites\n- Iterar y evaluar",
+      "tip": "Es la técnica más barata y rápida: siempre se empieza por aquí.",
+      "source": "d1"
+    },
+    {
+      "id": "D1-020",
+      "deck": "D1",
+      "type": "concept",
+      "question": "Tokens y context window: ¿qué son y cuándo afectan?",
+      "answer": "- Token: fragmento de texto (aprox. parte de una palabra). GenAI se cobra por tokens de entrada y salida.\n- Context window: máximo de tokens que el modelo procesa a la vez.\nSi se excede, se pierde información y baja la calidad. Prompts más largos implican más costo y latencia.",
+      "tip": "",
+      "source": "d1"
+    },
+    {
+      "id": "D1-021",
+      "deck": "D1",
+      "type": "scenario",
+      "question": "Las respuestas salen truncadas o incompletas al procesar documentos muy largos. ¿Qué pasa?",
+      "answer": "Se está alcanzando el límite de tokens o de la context window. Opciones: dividir y resumir el contenido, usar RAG para recuperar solo lo relevante o elegir un modelo con una ventana mayor.",
+      "tip": "",
+      "source": "d1"
+    },
+    {
+      "id": "D1-022",
+      "deck": "D1",
+      "type": "concept",
+      "question": "¿Qué es RAG y cuándo conviene?",
+      "answer": "Retrieval-Augmented Generation: en cada consulta recupera información de fuentes propias y la pasa al modelo, SIN modificar el modelo. Conviene con conocimiento corporativo que cambia seguido, cuando hay que citar fuentes y para reducir hallucinations. En AWS: Bedrock Knowledge Bases.",
+      "tip": "",
+      "source": "spectrum"
+    },
+    {
+      "id": "D1-023",
+      "deck": "D1",
+      "type": "concept",
+      "question": "¿Qué es fine-tuning y cuándo conviene?",
+      "answer": "Continúa el entrenamiento con datos propios y MODIFICA el modelo. Conviene para estilo, tono, formato o tareas de dominio que los prompts no logran. Requiere más datos, costo y mantenimiento, y no es lo ideal para información que cambia seguido.",
+      "tip": "",
+      "source": "spectrum"
+    },
+    {
+      "id": "D1-024",
+      "deck": "D1",
+      "type": "scenario",
+      "question": "Un asistente interno debe responder según políticas que cambian todos los meses. ¿RAG o fine-tuning?",
+      "answer": "RAG (por ejemplo, Bedrock Knowledge Bases): se actualiza la fuente sin reentrenar y las respuestas pueden citar el documento.",
+      "tip": "Información cambiante → RAG. Estilo o formato → fine-tuning.",
+      "source": "spectrum"
+    },
+    {
+      "id": "D1-025",
+      "deck": "D1",
+      "type": "scenario",
+      "question": "Los hechos de las respuestas son correctos, pero el tono y el formato no respetan la marca, aun después de optimizar los prompts. ¿Qué técnica?",
+      "answer": "Fine-tuning con ejemplos del estilo deseado: ya se agotó el prompt engineering y no falta conocimiento (eso sería RAG).",
+      "tip": "",
+      "source": "devto"
+    },
+    {
+      "id": "D1-026",
+      "deck": "D1",
+      "type": "list",
+      "question": "¿Cuál es la escalera de personalización de modelos?",
+      "answer": "1. Prompt engineering\n2. RAG\n3. Fine-tuning\n4. Continued pre-training / distillation\n5. Modelo propio\nSe sube de escalón solo cuando el anterior no alcanza.",
+      "tip": "Principio: empezar por lo más simple y profundizar solo si hace falta (GENOPS05).",
+      "source": "glops"
+    },
+    {
+      "id": "D1-027",
+      "deck": "D1",
+      "type": "concept",
+      "question": "¿Qué es una hallucination y cómo se mitiga?",
+      "answer": "Es una respuesta plausible pero falsa o inventada. Se mitiga con RAG sobre fuentes confiables, guardrails con detección de hallucinations (grounding), human-in-the-loop en decisiones críticas y evaluación continua.",
+      "tip": "",
+      "source": "d3"
+    },
+    {
+      "id": "D1-028",
+      "deck": "D1",
+      "type": "concept",
+      "question": "¿Qué es un foundation model (FM) y qué ventaja de negocio ofrece?",
+      "answer": "Es un modelo grande, pre-entrenado con datos masivos y de propósito general, que se adapta a muchas tareas. El costo del entrenamiento inicial lo absorbe el proveedor, así que usarlo o ajustarlo suele ser mucho más barato que entrenar desde cero.",
+      "tip": "",
+      "source": "cafg"
+    },
+    {
+      "id": "D1-029",
+      "deck": "D1",
+      "type": "list",
+      "question": "¿Qué categorías de herramientas de AI hay que reconocer por caso de uso?",
+      "answer": "- Recommendation engines\n- NLP (texto y lenguaje)\n- Computer vision\n- Document extraction\n- AI para customer operations (contact center, asistentes)",
+      "tip": "",
+      "source": "guia"
+    },
+    {
+      "id": "D2-030",
+      "deck": "D2",
+      "type": "concept",
+      "question": "¿Qué tres partes tiene un caso de uso de AI válido?",
+      "answer": "1. La capacidad de AI\n2. El mecanismo: cómo cambia el trabajo\n3. El resultado de negocio\nSi falta una de las tres, es un deseo y no un caso de uso.",
+      "tip": "",
+      "source": "devto"
+    },
+    {
+      "id": "D2-031",
+      "deck": "D2",
+      "type": "trap",
+      "question": "¿En qué orden se toman las decisiones sobre una iniciativa de AI?",
+      "answer": "Resultado → factibilidad → presupuesto.",
+      "tip": "Empezar por la tecnología o por el presupuesto es el error clásico.",
+      "source": "devto"
+    },
+    {
+      "id": "D2-032",
+      "deck": "D2",
+      "type": "list",
+      "question": "¿Con qué 4 criterios se prioriza un portafolio de iniciativas de AI?",
+      "answer": "- Valor de negocio\n- Factibilidad\n- Sostenibilidad: si se puede operar y financiar durante toda su vida\n- Alineación estratégica\nCon esos criterios se decide si cada iniciativa se escala, se pausa o se termina (2.1.3).",
+      "tip": "",
+      "source": "d2"
+    },
+    {
+      "id": "D2-033",
+      "deck": "D2",
+      "type": "list",
+      "question": "¿En qué áreas suelen estar los casos de uso de alto impacto según la guía?",
+      "answer": "- Customer operations\n- Sales y marketing\n- R&D\n- Software development",
+      "tip": "",
+      "source": "d2"
+    },
+    {
+      "id": "D2-034",
+      "deck": "D2",
+      "type": "concept",
+      "question": "Build vs. buy vs. partner: ¿cuándo conviene cada uno?",
+      "answer": "- Build: cuando la ventaja está en datos o lógica propios\n- Buy: cuando se necesita velocidad y la capacidad no diferencia\n- Partner: cuando falta expertise que no se puede contratar a tiempo\nSe decide caso por caso según presupuesto, plazos, capacidades internas, propuestas de proveedores y regulación.",
+      "tip": "Es una decisión por caso de uso, no una política para toda la empresa.",
+      "source": "devto"
+    },
+    {
+      "id": "D2-035",
+      "deck": "D2",
+      "type": "scenario",
+      "question": "La empresa no tiene skills de AI internos y el negocio exige resultados en 3 meses. ¿Qué recomiendas?",
+      "answer": "Buy o partner: una solución gestionada, un ISV de Marketplace o un partner con expertise.",
+      "tip": "\"Esperar a contratar\" y \"terminar\" son distractores.",
+      "source": "devto"
+    },
+    {
+      "id": "D2-036",
+      "deck": "D2",
+      "type": "trap",
+      "question": "¿Con qué tres decisiones puede cerrar una iniciativa o un piloto?",
+      "answer": "- Escalar\n- Pausar, con un fix concreto y una fecha\n- Terminar",
+      "tip": "El sunk cost nunca justifica seguir.",
+      "source": "devto"
+    },
+    {
+      "id": "D2-037",
+      "deck": "D2",
+      "type": "scenario",
+      "question": "Un piloto lleva 9 meses, los KPIs no mejoran respecto del baseline y ya se invirtió mucho. ¿Qué haces?",
+      "answer": "Decidir con datos: pausar con un fix y una fecha, o terminar. Lo ya invertido no es motivo para continuar. Documentar lo aprendido: los pilotos fallidos también orientan los próximos pasos.",
+      "tip": "",
+      "source": "devto"
+    },
+    {
+      "id": "D2-038",
+      "deck": "D2",
+      "type": "concept",
+      "question": "¿Qué es el pilot purgatory y cómo se evita?",
+      "answer": "Es tener muchos pilotos o POCs que nunca llegan a producción. Se evita con criterios de éxito y KPIs desde el inicio, puntos de decisión con fecha, foco en pocos casos de alto valor y un plan de producción que incluya gobernanza y operación (4.4.5).",
+      "tip": "",
+      "source": "pgroi"
+    },
+    {
+      "id": "D2-039",
+      "deck": "D2",
+      "type": "concept",
+      "question": "¿Cómo se calcula el ROI de una iniciativa de AI?",
+      "answer": "ROI = (valor ganado − costo total) ÷ costo total.\nEl costo total incluye la operación (inferencia, monitoreo, personas), no solo el build. El marco completo considera ahorro de tiempo, reducción de costos, aumento de ingresos y productividad.",
+      "tip": "AWS Prescriptive Guidance sugiere fijar los plazos de ROI con un análisis de break-even.",
+      "source": "devto"
+    },
+    {
+      "id": "D2-040",
+      "deck": "D2",
+      "type": "concept",
+      "question": "¿Por qué medir el baseline antes de implementar?",
+      "answer": "Sin baseline, una mejora es una afirmación y no evidencia. Los KPIs se eligen y se miden ANTES del lanzamiento (2.2.2).",
+      "tip": "",
+      "source": "devto"
+    },
+    {
+      "id": "D2-041",
+      "deck": "D2",
+      "type": "concept",
+      "question": "KPIs tangibles vs. intangibles",
+      "answer": "- Tangibles: reducción de costos, crecimiento de ingresos\n- Intangibles: satisfacción del cliente, productividad y experiencia del empleado\nHay que incluir ambos.",
+      "tip": "Un buen KPI de negocio no mide inputs (headcount, presupuesto) ni infraestructura (uptime, latencia).",
+      "source": "devto"
+    },
+    {
+      "id": "D2-042",
+      "deck": "D2",
+      "type": "concept",
+      "question": "Indicadores leading vs. lagging en AI",
+      "answer": "- Lagging: impacto en costos o ingresos; tarda meses en verse\n- Leading (meses 1 a 3): adopción, tendencia de calidad, hitos de entrega. Anticipan el éxito (2.2.4).",
+      "tip": "",
+      "source": "devto"
+    },
+    {
+      "id": "D2-043",
+      "deck": "D2",
+      "type": "concept",
+      "question": "¿Qué significa atribución al medir valor?",
+      "answer": "Demostrar que fue la AI la que causó el cambio (por ejemplo, con un grupo de control o una prueba A/B) y no que el número se movió por otros factores.",
+      "tip": "",
+      "source": "devto"
+    },
+    {
+      "id": "D2-044",
+      "deck": "D2",
+      "type": "concept",
+      "question": "¿Cuál es el gasto \"correcto\" en GenAI?",
+      "answer": "GenAI se cobra por token mientras está en uso. El gasto correcto es el que justifican los KPIs, no el mínimo posible.",
+      "tip": "",
+      "source": "devto"
+    },
+    {
+      "id": "D2-045",
+      "deck": "D2",
+      "type": "list",
+      "question": "¿Qué modelos de precio existen para soluciones de AI?",
+      "answer": "- Por consumo: tokens o requests (por ejemplo, Bedrock on-demand)\n- Por instancia o capacidad: throughput provisionado, endpoints dedicados\n- Por usuario o seat: asistentes como Amazon Quick\nSe elige según la previsibilidad y el volumen de uso.",
+      "tip": "",
+      "source": "guia"
+    },
+    {
+      "id": "D2-046",
+      "deck": "D2",
+      "type": "list",
+      "question": "¿Para qué sirve cada herramienta de costos de AWS en un business case?",
+      "answer": "- AWS Pricing Calculator: estimar antes de construir\n- AWS Cost Explorer: ver el gasto real; conviene taggear cada iniciativa\n- Savings Plans: compromiso de 1 o 3 años a menor precio para cargas estables, no para pilotos",
+      "tip": "",
+      "source": "devto"
+    },
+    {
+      "id": "D2-047",
+      "deck": "D2",
+      "type": "list",
+      "question": "Controles básicos de costo en GenAI",
+      "answer": "- Acortar prompts y outputs (menos tokens)\n- Elegir un modelo del tamaño adecuado (right-sizing)\n- Etiquetar recursos y seguir el costo en todo el ciclo de vida\n- Evaluar el trade-off entre costo y rendimiento del modelo\n- Comprometer capacidad solo cuando la carga sea estable",
+      "tip": "",
+      "source": "glcost"
+    },
+    {
+      "id": "D2-048",
+      "deck": "D2",
+      "type": "trap",
+      "question": "¿Qué genera una ventaja competitiva DURADERA con AI?",
+      "answer": "Los datos propios y el flywheel que generan (más uso → más datos → mejor modelo → más valor).",
+      "tip": "Ser primero, gastar más o construir en vez de comprar NO son ventajas duraderas por sí mismas.",
+      "source": "devto"
+    },
+    {
+      "id": "D2-049",
+      "deck": "D2",
+      "type": "scenario",
+      "question": "Proponen migrar a otra plataforma de AI \"porque es mejor\". ¿Qué evalúas?",
+      "answer": "Continuidad del negocio, costos totales de la migración, preparación de los datos e impacto en performance (2.1.5).",
+      "tip": "Cambiar de plataforma cambia la factura, no el resultado de negocio.",
+      "source": "d2"
+    },
+    {
+      "id": "D2-050",
+      "deck": "D2",
+      "type": "concept",
+      "question": "¿Qué es el \"quiet drain\" de un portafolio de AI?",
+      "answer": "Iniciativas que nadie revisa y que siguen consumiendo presupuesto sin generar valor. Se previene con revisiones periódicas del portafolio y decisiones de escalar, pausar o terminar.",
+      "tip": "",
+      "source": "devto"
+    },
+    {
+      "id": "D2-051",
+      "deck": "D2",
+      "type": "concept",
+      "question": "¿Cómo se define el nivel de inversión en AI?",
+      "answer": "Según la madurez de la industria y la dinámica competitiva (2.3.4). Si los competidores adoptan rápido, hay que invertir para no quedar atrás; si la industria es incipiente, conviene experimentar con apuestas acotadas y medibles.",
+      "tip": "",
+      "source": "d2"
+    },
+    {
+      "id": "D2-052",
+      "deck": "D2",
+      "type": "concept",
+      "question": "Además de la eficiencia, ¿qué otro valor puede aportar la AI?",
+      "answer": "Puede transformar el modelo de negocio: nuevos productos o servicios, nuevos canales, personalización a escala o monetización de datos (2.3.2).",
+      "tip": "",
+      "source": "d2"
+    },
+    {
+      "id": "D2-053",
+      "deck": "D2",
+      "type": "list",
+      "question": "Working Backwards: ¿cuáles son las 5 preguntas del cliente?",
+      "answer": "1. ¿Quién es el cliente?\n2. ¿Cuál es el problema u oportunidad del cliente?\n3. ¿Cuál es el beneficio más importante?\n4. ¿Cómo sabes qué necesita o quiere el cliente?\n5. ¿Cómo es la experiencia?",
+      "tip": "Se trabaja hacia atrás desde el resultado para el cliente hasta la solución y los datos necesarios.",
+      "source": "gen"
+    },
+    {
+      "id": "D2-054",
+      "deck": "D2",
+      "type": "scenario",
+      "question": "El CEO pide \"usar GenAI en toda la empresa\" sin casos definidos. ¿Cuál es el primer paso?",
+      "answer": "Partir de los resultados de negocio: identificar y priorizar casos de alto impacto (Working Backwards), con dueño, KPIs y baseline. No elegir la tecnología primero.",
+      "tip": "",
+      "source": "cafj"
+    },
+    {
+      "id": "D2-055",
+      "deck": "D2",
+      "type": "scenario",
+      "question": "Un piloto fue exitoso en una unidad y quieren escalarlo a toda la empresa. ¿Qué validas?",
+      "answer": "- Que la mejora frente al baseline sea real (atribución)\n- El costo a escala: la inferencia crece con el uso\n- Readiness de datos y de las personas en las demás áreas\n- Requisitos de gobernanza y operación\n- Continuidad del negocio\nLuego se escala por fases (4.4.6).",
+      "tip": "",
+      "source": "d4"
+    },
+    {
+      "id": "D3-056",
+      "deck": "D3",
+      "type": "list",
+      "question": "¿Qué dimensiones de responsible AI nombra la guía del examen (3.1.1)?",
+      "answer": "Fairness, explainability, privacy, safety, transparency y robustness.",
+      "tip": "AWS define 8 en total: agrega controllability, veracity (junto con robustness) y governance. Ver el mazo Responsible AI.",
+      "source": "d3"
+    },
+    {
+      "id": "D3-057",
+      "deck": "D3",
+      "type": "concept",
+      "question": "¿Qué es governance by design?",
+      "answer": "Integrar responsible AI y gobernanza desde la planificación del proyecto, no agregarlas al final (3.1.3). Incluye definir riesgos, controles y responsables desde el día uno.",
+      "tip": "",
+      "source": "d3"
+    },
+    {
+      "id": "D3-058",
+      "deck": "D3",
+      "type": "scenario",
+      "question": "El objetivo de negocio choca con un principio de responsible AI (por ejemplo, máxima precisión vs. explicabilidad). ¿Cómo lo manejas?",
+      "answer": "Hacer explícito el tradeoff, evaluarlo según el riesgo y el impacto, escalarlo al governance board y documentar la decisión. En casos de alto riesgo, el principio no se sacrifica.",
+      "tip": "",
+      "source": "d3"
+    },
+    {
+      "id": "D3-059",
+      "deck": "D3",
+      "type": "concept",
+      "question": "¿Cuándo hace falta supervisión humana y con qué salvaguardas?",
+      "answer": "En decisiones de alto impacto (crédito, salud, empleo, legal), cuando el modelo tiene baja confianza, con contenido sensible o ante casos nuevos. Salvaguardas: detección de hallucinations, guardrails, criterios de escalamiento y human-in-the-loop (3.1.4).",
+      "tip": "",
+      "source": "d3"
+    },
+    {
+      "id": "D3-060",
+      "deck": "D3",
+      "type": "scenario",
+      "question": "Un modelo que recomienda aprobar o rechazar créditos. ¿Qué controles exige?",
+      "answer": "- Clasificarlo como de alto riesgo\n- Revisión humana de las decisiones\n- Explainability para el cliente y el regulador\n- Pruebas de fairness y bias\n- Monitoreo continuo de bias drift\n- Participación de legal y compliance",
+      "tip": "",
+      "source": "d3"
+    },
+    {
+      "id": "D3-061",
+      "deck": "D3",
+      "type": "concept",
+      "question": "¿Cómo debe ser la estructura de gobernanza de AI?",
+      "answer": "Un comité o board multidisciplinario (negocio, técnica, legal, compliance, riesgo, RR. HH., comunicaciones) con roles y accountability claros, políticas y procesos de aprobación (3.2.1).",
+      "tip": "Según el CAF-AI, el primer paso es identificar a los stakeholders clave y armar un equipo con representación de varias unidades de negocio.",
+      "source": "cafg"
+    },
+    {
+      "id": "D3-062",
+      "deck": "D3",
+      "type": "concept",
+      "question": "¿Para qué sirve un marco de clasificación de riesgo de AI?",
+      "answer": "Para categorizar los casos de uso por nivel de riesgo (por ejemplo, bajo, medio, alto o inaceptable) y aplicar controles proporcionales durante todo el ciclo de vida. Así se priorizan las decisiones de gobernanza (3.2.4).",
+      "tip": "",
+      "source": "d3"
+    },
+    {
+      "id": "D3-063",
+      "deck": "D3",
+      "type": "concept",
+      "question": "¿Dónde puede aparecer el sesgo en el ciclo de vida de la AI?",
+      "answer": "En todas las etapas: datos (muestreo, históricos), etiquetado, diseño del modelo, despliegue y uso. Por eso el bias drift se monitorea de forma continua (3.3.2).",
+      "tip": "",
+      "source": "d3"
+    },
+    {
+      "id": "D3-064",
+      "deck": "D3",
+      "type": "list",
+      "question": "¿Qué riesgos de contenido dañino y de propiedad intelectual tiene la GenAI?",
+      "answer": "- Outputs tóxicos o dañinos\n- Infracción de copyright\n- Fuga de datos propietarios en prompts o desde el modelo\n- Dudas sobre la propiedad del output\nMitigación: guardrails, políticas de uso, revisión de los términos del proveedor y controles de datos.",
+      "tip": "",
+      "source": "d3"
+    },
+    {
+      "id": "D3-065",
+      "deck": "D3",
+      "type": "list",
+      "question": "¿Cuáles son los riesgos de confiabilidad según la guía (3.3.4)?",
+      "answer": "- Hallucinations\n- Degradación de la calidad de los datos\n- Model drift",
+      "tip": "",
+      "source": "d3"
+    },
+    {
+      "id": "D3-066",
+      "deck": "D3",
+      "type": "list",
+      "question": "¿Qué riesgos emergentes de los foundation models destaca el CAF-AI?",
+      "answer": "- Hallucinations\n- Infracción de copyright\n- Fuga de datos del modelo (model data leakage)\n- Jailbreaks",
+      "tip": "",
+      "source": "cafg"
+    },
+    {
+      "id": "D3-067",
+      "deck": "D3",
+      "type": "concept",
+      "question": "Controles de acceso y seguridad de datos en AI (3.2.3)",
+      "answer": "Least privilege, clasificación de datos, cifrado, no enviar datos sensibles a herramientas no aprobadas y soluciones que respeten los permisos de cada usuario.",
+      "tip": "",
+      "source": "d3"
+    },
+    {
+      "id": "D3-068",
+      "deck": "D3",
+      "type": "concept",
+      "question": "¿Qué implica el modelo de responsabilidad compartida aplicado a la AI?",
+      "answer": "AWS es responsable de la seguridad de la infraestructura y de los servicios gestionados. El cliente es responsable de sus datos, accesos, configuración, prompts, uso responsable y de cómo usa los outputs.",
+      "tip": "",
+      "source": "guia"
+    },
+    {
+      "id": "D3-069",
+      "deck": "D3",
+      "type": "trap",
+      "question": "Un proveedor muestra su página de \"Responsible AI\". ¿Alcanza como evidencia?",
+      "answer": "No: es marketing, no prueba. Hay que pedir evidencia concreta: documentación de usos previstos y limitaciones (como las AI Service Cards), evaluaciones, auditorías o certificaciones (por ejemplo, ISO/IEC 42001).",
+      "tip": "",
+      "source": "devto"
+    },
+    {
+      "id": "D3-070",
+      "deck": "D3",
+      "type": "scenario",
+      "question": "Los empleados usan chatbots públicos y pegan datos de clientes. ¿Cuál es la mejor respuesta?",
+      "answer": "Gestionarlo como shadow AI: clasificar las herramientas (approved / blocked / under evaluation), ofrecer una alternativa aprobada y segura, publicar una política de uso y capacitar.",
+      "tip": "Solo prohibir no funciona: hay que dar un camino aprobado.",
+      "source": "devto"
+    },
+    {
+      "id": "D3-071",
+      "deck": "D3",
+      "type": "concept",
+      "question": "¿Cómo se identifican los riesgos de cumplimiento regulatorio en procesos con AI (3.2.2)?",
+      "answer": "Mapear qué normas aplican (privacidad, regulación sectorial, leyes de AI), involucrar a legal y compliance desde el inicio y documentar los controles, la trazabilidad y las decisiones.",
+      "tip": "",
+      "source": "d3"
+    },
+    {
+      "id": "D4-072",
+      "deck": "D4",
+      "type": "list",
+      "question": "¿Qué dimensiones se evalúan en la readiness de AI (4.1.1)?",
+      "answer": "- Alineación del liderazgo\n- Calidad de los datos\n- Preparación cultural\n- Infraestructura técnica\n- Marcos de gobernanza",
+      "tip": "",
+      "source": "d4"
+    },
+    {
+      "id": "D4-073",
+      "deck": "D4",
+      "type": "trap",
+      "question": "¿Qué define el nivel de readiness de una organización?",
+      "answer": "La dimensión MÁS DÉBIL, no el promedio. Si el liderazgo es fuerte pero los datos son malos, lo prioritario es cerrar la brecha de datos.",
+      "tip": "",
+      "source": "devto"
+    },
+    {
+      "id": "D4-074",
+      "deck": "D4",
+      "type": "list",
+      "question": "¿En qué cuatro áreas se identifican las brechas de capacidad (4.1.3)?",
+      "answer": "Personas, procesos, tecnología y gobernanza.",
+      "tip": "",
+      "source": "d4"
+    },
+    {
+      "id": "D4-075",
+      "deck": "D4",
+      "type": "concept",
+      "question": "¿Para qué sirven los modelos de madurez de AI?",
+      "answer": "Para ubicar a la organización en un continuo que va de la experimentación al despliegue a escala empresarial, y priorizar inversiones y caminos de progresión según ese nivel (4.1.2 y 4.1.4).",
+      "tip": "",
+      "source": "d4"
+    },
+    {
+      "id": "D4-076",
+      "deck": "D4",
+      "type": "scenario",
+      "question": "Los datos están en silos entre unidades de negocio y no están listos. ¿Qué haces?",
+      "answer": "Es una brecha de factibilidad: pausar y arreglar los datos en la fuente. Definir la estrategia de datos, la propiedad de los datos y marcos para compartirlos antes de escalar (4.2.1 y 4.2.2).",
+      "tip": "",
+      "source": "devto"
+    },
+    {
+      "id": "D4-077",
+      "deck": "D4",
+      "type": "concept",
+      "question": "¿Qué roles de liderazgo impulsan la transformación con AI (4.3.1)?",
+      "answer": "Patrocinio ejecutivo (sponsor), alineación del liderazgo y AI champions en las áreas.",
+      "tip": "",
+      "source": "d4"
+    },
+    {
+      "id": "D4-078",
+      "deck": "D4",
+      "type": "concept",
+      "question": "¿Cómo deben ser los equipos de AI (4.3.2)?",
+      "answer": "Multidisciplinarios: negocio, técnica, legal y compliance, con responsabilidades claras.",
+      "tip": "",
+      "source": "d4"
+    },
+    {
+      "id": "D4-079",
+      "deck": "D4",
+      "type": "scenario",
+      "question": "Los empleados temen perder su trabajo por la AI. ¿Qué hace el líder?",
+      "answer": "- Comunicar con transparencia: plazos, expectativas e impacto en los roles (4.3.3)\n- Ofrecer upskilling\n- Mover a las personas de tareas manuales a supervisar y colaborar con la AI, valorando el pensamiento crítico, la empatía y la creatividad (4.3.6)",
+      "tip": "",
+      "source": "d4"
+    },
+    {
+      "id": "D4-080",
+      "deck": "D4",
+      "type": "scenario",
+      "question": "La cultura es aversa al riesgo y tiene miedo al fracaso. ¿Cómo interviene el liderazgo?",
+      "answer": "Con patrocinio visible, quick wins, espacios seguros para experimentar (POCs, hackathons), reconocimiento de lo aprendido y comunicación de los resultados (4.3.4).",
+      "tip": "",
+      "source": "d4"
+    },
+    {
+      "id": "D4-081",
+      "deck": "D4",
+      "type": "list",
+      "question": "¿Qué programas aceleran la alfabetización en AI del personal (4.3.5)?",
+      "answer": "- Programas de POC\n- Hackathons\n- Capacitación por rol\n- Formación en responsible AI",
+      "tip": "En el CAF-AI corresponde a la capacidad ML Fluency (People).",
+      "source": "d4"
+    },
+    {
+      "id": "D4-082",
+      "deck": "D4",
+      "type": "trap",
+      "question": "¿Cuáles son las fases de transformación según la guía y según el CAF-AI?",
+      "answer": "- Guía del examen (4.4.1): envision → experiment → launch → scale\n- CAF-AI: Envision → Align → Launch → Scale\nAmbas son iterativas e incrementales.",
+      "tip": "Ojo con la segunda fase: \"experiment\" en la guía, \"Align\" en el CAF-AI.",
+      "source": "d4"
+    },
+    {
+      "id": "D4-083",
+      "deck": "D4",
+      "type": "scenario",
+      "question": "¿Por dónde conviene empezar una transformación con AI?",
+      "answer": "Con victorias de corto plazo que generen valor visible y credibilidad, y desde ahí avanzar por fases hacia el despliegue empresarial (4.4.2).",
+      "tip": "El CAF-AI lo resume así: no intentes todo a la vez; visión ambiciosa más pasos pragmáticos con KPIs.",
+      "source": "cafj"
+    },
+    {
+      "id": "D4-084",
+      "deck": "D4",
+      "type": "concept",
+      "question": "¿Qué rol cumple un AI Center of Excellence (CoE)?",
+      "answer": "Es un equipo central que comparte patrones, estándares y asesoría, y crea mecanismos de colaboración entre áreas (4.4.3).",
+      "tip": "Debe habilitar a los equipos, no convertirse en un cuello de botella.",
+      "source": "devto"
+    },
+    {
+      "id": "D4-085",
+      "deck": "D4",
+      "type": "list",
+      "question": "Operating models para AI: centralizado, federado y hub-and-spoke",
+      "answer": "- Centralizado: el CoE controla todo. Es consistente, pero se vuelve cuello de botella al escalar.\n- Federado: las unidades de negocio son responsables bajo estándares compartidos. Sirve en empresas grandes con gobierno de TI maduro.\n- Hub-and-spoke: el equipo central maneja los servicios compartidos y cada unidad lo propio.",
+      "tip": "",
+      "source": "pggov"
+    },
+    {
+      "id": "D4-086",
+      "deck": "D4",
+      "type": "scenario",
+      "question": "Todas las iniciativas pasan por el CoE y los proyectos se demoran meses. ¿Qué recomiendas?",
+      "answer": "Que el CoE pase de ejecutar todo a habilitar (estándares, plataformas y guardrails compartidos) y evolucionar a un modelo federado o hub-and-spoke.",
+      "tip": "",
+      "source": "pggov"
+    },
+    {
+      "id": "D4-087",
+      "deck": "D4",
+      "type": "concept",
+      "question": "¿Qué se necesita para sostener el valor de la AI a largo plazo (4.4.4)?",
+      "answer": "Feedback continuo de usuarios y negocio, métricas de éxito revisadas periódicamente y ajustes iterativos.",
+      "tip": "",
+      "source": "d4"
+    },
+    {
+      "id": "D4-088",
+      "deck": "D4",
+      "type": "concept",
+      "question": "¿Qué falta para pasar de una iniciativa experimental a producción (4.4.5)?",
+      "answer": "Requisitos de gobernanza (riesgos, aprobaciones, responsible AI) y de operación (monitoreo, soporte, costos, dueño del servicio), además de un KPI validado contra el baseline.",
+      "tip": "",
+      "source": "d4"
+    },
+    {
+      "id": "CAF-089",
+      "deck": "CAF",
+      "type": "concept",
+      "question": "¿Qué es el AWS CAF-AI y cómo se relaciona con el AWS CAF?",
+      "answer": "Es un modelo mental para generar valor de negocio con AI/ML/GenAI a medida que maduran las capacidades organizacionales. Extiende el AWS CAF: conserva sus capacidades, enriquece muchas para AI y agrega capacidades nuevas.",
+      "tip": "Su objetivo es ir más allá de un solo POC.",
+      "source": "caf"
+    },
+    {
+      "id": "CAF-090",
+      "deck": "CAF",
+      "type": "list",
+      "question": "¿Cuáles son las 6 perspectivas del CAF-AI?",
+      "answer": "- De negocio: Business, People, Governance\n- Técnicas: Platform, Security, Operations",
+      "tip": "Mnemónico: BPG + PSO.",
+      "source": "cafcap"
+    },
+    {
+      "id": "CAF-091",
+      "deck": "CAF",
+      "type": "trap",
+      "question": "¿Cuáles son las 4 capacidades NUEVAS del CAF-AI y en qué perspectiva está cada una?",
+      "answer": "- Business → Generative AI\n- People → ML Fluency\n- Governance → Responsible use of AI\n- Platform → AI Lifecycle Management and MLOps",
+      "tip": "Hay una nueva en cada una de las primeras 4 perspectivas (B-P-G-P). Security y Operations no tienen capacidades nuevas.",
+      "source": "cafcap"
+    },
+    {
+      "id": "CAF-092",
+      "deck": "CAF",
+      "type": "list",
+      "question": "¿Qué stakeholders representa cada perspectiva?",
+      "answer": "- Business: CEO, CFO, COO, CIO, CTO\n- People: CHRO, CIO, COO, CTO, cloud director\n- Governance: chief transformation officer, CIO, CTO, CFO, CDO, CRO\n- Platform: CTO, líderes de tecnología, MLOps, data scientists\n- Security: CISO, CCO, auditoría interna, arquitectos de seguridad\n- Operations: líderes de infraestructura y operaciones, MLOps, SRE, ITSM",
+      "tip": "",
+      "source": "cafcap"
+    },
+    {
+      "id": "CAF-093",
+      "deck": "CAF",
+      "type": "list",
+      "question": "Perspectiva Business: ¿qué capacidades incluye?",
+      "answer": "- Strategy Management\n- Product Management\n- Business Insight\n- Portfolio Management: priorizar productos de AI valiosos y factibles\n- Innovation Management\n- NUEVA: Generative AI, para aprovechar modelos grandes de propósito general",
+      "tip": "",
+      "source": "cafb"
+    },
+    {
+      "id": "CAF-094",
+      "deck": "CAF",
+      "type": "list",
+      "question": "Perspectiva People: ¿qué capacidades incluye?",
+      "answer": "- NUEVA: ML Fluency, un lenguaje y modelo mental compartidos\n- Workforce Transformation: talento de AI, del usuario al builder\n- Organizational Alignment\n- Culture Evolution (\"culture is king\")",
+      "tip": "",
+      "source": "cafp"
+    },
+    {
+      "id": "CAF-095",
+      "deck": "CAF",
+      "type": "list",
+      "question": "Perspectiva Governance: ¿qué capacidades incluye?",
+      "answer": "- Cloud Financial Management: planificar, medir y optimizar el costo de AI\n- Data Curation: valor desde catálogos y productos de datos\n- Risk Management\n- NUEVA: Responsible use of AI",
+      "tip": "",
+      "source": "cafg"
+    },
+    {
+      "id": "CAF-096",
+      "deck": "CAF",
+      "type": "list",
+      "question": "Perspectiva Platform: ¿qué capacidades incluye?",
+      "answer": "- Platform Architecture\n- Modern Application Development\n- NUEVA: AI Lifecycle Management and MLOps\n- Data Architecture\n- Platform Engineering\n- Data Engineering\n- Provisioning and Orchestration\n- CI/CD",
+      "tip": "",
+      "source": "cafpl"
+    },
+    {
+      "id": "CAF-097",
+      "deck": "CAF",
+      "type": "list",
+      "question": "Perspectiva Security: ¿qué capacidades enriquece?",
+      "answer": "- Vulnerability Management\n- Security Governance\n- Security Assurance\n- Threat Detection\n- Infrastructure Protection\n- Data Protection\n- Application Security\nSe enfoca en los vectores de ataque propios de la AI.",
+      "tip": "",
+      "source": "cafs"
+    },
+    {
+      "id": "CAF-098",
+      "deck": "CAF",
+      "type": "list",
+      "question": "Perspectiva Operations: ¿qué capacidades enriquece?",
+      "answer": "- Incident and Problem Management: comportamientos imprevistos de la AI\n- Performance and Capacity: rendimiento de los workloads de AI",
+      "tip": "",
+      "source": "cafo"
+    },
+    {
+      "id": "CAF-099",
+      "deck": "CAF",
+      "type": "list",
+      "question": "¿Cuáles son los 4 elementos críticos del AI journey?",
+      "answer": "1. Business outcomes: el destino del que se trabaja hacia atrás\n2. AI flywheel: el motor\n3. Data y data strategy: lo que mantiene el flywheel en movimiento\n4. Foundational capabilities: lo que define el éxito o el fracaso",
+      "tip": "",
+      "source": "cafj"
+    },
+    {
+      "id": "CAF-100",
+      "deck": "CAF",
+      "type": "concept",
+      "question": "¿Qué es el AI flywheel?",
+      "answer": "Un ciclo virtuoso: datos de calidad → entrenar o ajustar el modelo → predicciones → mejores resultados de negocio → más y mejores relaciones con clientes → más datos y de mejor calidad.",
+      "tip": "Es la base de una ventaja competitiva sostenible.",
+      "source": "cafj"
+    },
+    {
+      "id": "CAF-101",
+      "deck": "CAF",
+      "type": "list",
+      "question": "¿Qué pasa en cada fase del CAF-AI (Envision, Align, Launch, Scale)?",
+      "answer": "- Envision: identificar y priorizar oportunidades con dueño y resultados medibles; mapear los datos necesarios trabajando hacia atrás\n- Align: capacidades fundacionales, dependencias entre áreas, preocupaciones de los stakeholders y change management\n- Launch: llevar pilotos de POC a producción y demostrar valor incremental\n- Scale: escalar los pilotos en producción para lograr valor amplio y sostenido",
+      "tip": "",
+      "source": "cafj"
+    },
+    {
+      "id": "CAF-102",
+      "deck": "CAF",
+      "type": "scenario",
+      "question": "Los stakeholders no están alineados y hay dependencias entre áreas sin resolver. ¿En qué fase del CAF-AI estás y qué haces?",
+      "answer": "En la fase Align: hacer visibles las dependencias y preocupaciones, trabajar las capacidades fundacionales y el change management.",
+      "tip": "",
+      "source": "cafj"
+    },
+    {
+      "id": "CAF-103",
+      "deck": "CAF",
+      "type": "scenario",
+      "question": "Hay muchos POCs y ninguno llega a producción. ¿Qué sugiere el CAF-AI?",
+      "answer": "Pasar a Launch (de POC a producción, demostrando valor incremental) y luego a Scale. Aprender también de los pilotos fallidos antes de escalar.",
+      "tip": "",
+      "source": "cafj"
+    },
+    {
+      "id": "CAF-104",
+      "deck": "CAF",
+      "type": "concept",
+      "question": "¿Cuál es el modelo de 5 pasos del CAF-AI para la estrategia de AI?",
+      "answer": "Business outcomes → oportunidades de AI → dominios de transformación → capacidades fundacionales → proceso iterativo (evaluar, derivar e implementar acciones).",
+      "tip": "Los dominios de transformación del AWS CAF son Technology, Process, Organization y Product.",
+      "source": "cafblog"
+    },
+    {
+      "id": "CAF-105",
+      "deck": "CAF",
+      "type": "concept",
+      "question": "¿Qué son los costos \"zig-zag\" de la AI?",
+      "answer": "Las fases alternan costos altos y bajos (datos, POC, MVP, inferencia). Hay que etiquetar y seguir los costos durante todo el ciclo y medir el trade-off entre costo y rendimiento del modelo para mantener el ROI positivo. Es la capacidad Cloud Financial Management.",
+      "tip": "",
+      "source": "cafg"
+    },
+    {
+      "id": "CAF-106",
+      "deck": "CAF",
+      "type": "scenario",
+      "question": "El modelo se estancó en precisión. ¿Qué recomienda el CAF-AI?",
+      "answer": "Volver a los datos: enriquecerlos, ampliarlos o mejorarlos. Suele ser más fácil que rearquitecturar el modelo. Es la capacidad Data Curation: tratar los datos como un producto y \"first-class citizen\".",
+      "tip": "",
+      "source": "cafg"
+    },
+    {
+      "id": "CAF-107",
+      "deck": "CAF",
+      "type": "scenario",
+      "question": "Los equipos de negocio y técnicos \"no hablan el mismo idioma\" sobre AI. ¿Qué capacidad del CAF-AI aplica?",
+      "answer": "ML Fluency (perspectiva People, capacidad nueva): construir un lenguaje y un modelo mental compartidos.",
+      "tip": "",
+      "source": "cafp"
+    },
+    {
+      "id": "CAF-108",
+      "deck": "CAF",
+      "type": "concept",
+      "question": "¿Cómo mitiga el CAF-AI el riesgo de sunk cost?",
+      "answer": "Con prácticas como model cards e inputs adversariales, y mecanismos como POCs, MLPs (minimum lovable products) y MVPs, que permiten validar antes de invertir más.",
+      "tip": "",
+      "source": "cafg"
+    },
+    {
+      "id": "CAF-109",
+      "deck": "CAF",
+      "type": "scenario",
+      "question": "La AI muestra comportamientos inesperados en producción. ¿Qué perspectiva y capacidad aplican?",
+      "answer": "Operations → Incident and Problem Management. Para drift, monitoreo y reentrenamiento: Platform → AI Lifecycle Management and MLOps.",
+      "tip": "",
+      "source": "cafo"
+    },
+    {
+      "id": "CAF-N05",
+      "deck": "CAF",
+      "type": "list",
+      "question": "¿Qué señales indican cada fase del CAF-AI?",
+      "answer": "- Envision: se buscan y priorizan oportunidades; todavía no hay casos definidos con dueño y KPIs\n- Align: hay casos elegidos, pero faltan capacidades fundacionales, alineación entre áreas, gobernanza o change management\n- Launch: pilotos que pasan de POC a producción y demuestran valor incremental en un ámbito acotado\n- Scale: lo que está en producción se extiende para lograr valor amplio y sostenido en la organización",
+      "tip": "Ubica la fase por la evidencia del escenario, no por la ambición de la empresa.",
+      "source": "cafj"
+    },
+    {
+      "id": "CAF-N06",
+      "deck": "CAF",
+      "type": "trap",
+      "question": "¿Cómo practicar las preguntas sobre fases del CAF-AI?",
+      "answer": "Hay cuatro patrones que conviene practicar:\n1. Identificar la fase actual a partir de las señales del escenario\n2. Elegir el siguiente paso para avanzar de fase\n3. Ubicar una actividad en su fase (por ejemplo, change management → Align)\n4. No confundir las fases de la guía del examen (envision, experiment, launch, scale) con las del CAF-AI (Envision, Align, Launch, Scale)",
+      "tip": "Fíjate si la pregunta habla de la organización o de una iniciativa. La fase de la organización no la define su iniciativa más avanzada.",
+      "source": "cafj"
+    },
+    {
+      "id": "CAF-N07",
+      "deck": "CAF",
+      "type": "scenario",
+      "question": "Una organización tiene un caso de AI en producción en una unidad de negocio, con gobernanza definida, y otras unidades recién desarrollan POCs. ¿En qué fase del CAF-AI está la organización?",
+      "answer": "Launch.\n- Launch es llevar pilotos de POC a producción y demostrar valor incremental: es lo que logró una unidad de negocio.\n- Todavía no es Scale: Scale extiende lo que está en producción para lograr valor amplio y sostenido, y el resto de las unidades sigue en POC.\n- Ya no es Envision ni Align: hay un caso priorizado, gobernanza definida y valor en producción.\nSiguiente paso: usar esa unidad como patrón (gobernanza, métricas, plataforma) y escalar a las demás, por ejemplo con un CoE que habilite.",
+      "tip": "Distractor típico: Scale, porque \"ya hay algo en producción\". Una unidad en producción no es escala empresarial. Otro distractor: Envision, porque \"hay POCs\"; la organización ya pasó esa fase.",
+      "source": "cafj"
+    },
+    {
+      "id": "WAL-110",
+      "deck": "WAL",
+      "type": "list",
+      "question": "¿Cuáles son las 6 fases del ciclo de vida del Generative AI Lens?",
+      "answer": "1. Scoping\n2. Model selection\n3. Model customization\n4. Development and integration\n5. Deployment\n6. Continuous improvement\nEs iterativo, no waterfall.",
+      "tip": "",
+      "source": "gl"
+    },
+    {
+      "id": "WAL-111",
+      "deck": "WAL",
+      "type": "concept",
+      "question": "¿Qué se decide en la fase de Scoping (GenAI Lens)?",
+      "answer": "- Si GenAI es relevante para el problema, considerando riesgos y costo de inversión\n- Modelo off-the-shelf o personalizado; uno o varios modelos\n- Métricas de éxito, factibilidad, perfil de riesgo y costos (largo de prompts, modelo, orquestación de agentes)",
+      "tip": "",
+      "source": "gl"
+    },
+    {
+      "id": "WAL-112",
+      "deck": "WAL",
+      "type": "list",
+      "question": "Técnicas de Model customization según el GenAI Lens",
+      "answer": "- Prompt engineering\n- RAG\n- Agents\n- Fine-tuning\n- Continued pre-training\n- Model distillation\n- Human feedback alignment",
+      "tip": "",
+      "source": "gl"
+    },
+    {
+      "id": "WAL-113",
+      "deck": "WAL",
+      "type": "list",
+      "question": "¿Cuáles son los 6 principios de diseño del GenAI Lens?",
+      "answer": "- Controlled autonomy: guardrails y límites\n- Comprehensive observability\n- Optimize resource efficiency: right-sizing basado en datos\n- Distributed resilience\n- Standardize resource management: catálogos centralizados de prompts, modelos y permisos\n- Secure interaction boundaries: least privilege y sanitización de inputs y outputs",
+      "tip": "",
+      "source": "gldp"
+    },
+    {
+      "id": "WAL-114",
+      "deck": "WAL",
+      "type": "concept",
+      "question": "GENOPS05: ¿cuándo personalizar un modelo?",
+      "answer": "Empezar por prompt engineering y avanzar a RAG, fine-tuning o un modelo propio solo si hace falta.",
+      "tip": "",
+      "source": "glops"
+    },
+    {
+      "id": "WAL-115",
+      "deck": "WAL",
+      "type": "concept",
+      "question": "GENCOST03-BP01: ¿cómo se optimiza el costo de inferencia?",
+      "answer": "Optimizando el largo de los prompts: con infraestructura gestionada, más tokens implican más costo por inferencia. Existe Amazon Bedrock Prompt Optimization.",
+      "tip": "",
+      "source": "glcost"
+    },
+    {
+      "id": "WAL-116",
+      "deck": "WAL",
+      "type": "list",
+      "question": "¿Cuáles son los 6 pilares del Well-Architected Framework?",
+      "answer": "Operational Excellence, Security, Reliability, Performance Efficiency, Cost Optimization y Sustainability.",
+      "tip": "",
+      "source": "glmain"
+    },
+    {
+      "id": "WAL-117",
+      "deck": "WAL",
+      "type": "list",
+      "question": "¿Cuáles son las 6 fases del ciclo de vida del Machine Learning Lens?",
+      "answer": "1. Business goal identification\n2. ML problem framing\n3. Data processing\n4. Model development\n5. Deployment\n6. Monitoring\nNo son estrictamente secuenciales: hay feedback loops.",
+      "tip": "",
+      "source": "ml"
+    },
+    {
+      "id": "WAL-118",
+      "deck": "WAL",
+      "type": "trap",
+      "question": "¿Cuál es la fase MÁS importante del ML lifecycle y qué se hace en ella?",
+      "answer": "Business goal identification:\n- Determinar si ML es el enfoque correcto y si hay suficientes datos de calidad\n- Alinear a los stakeholders y formular la pregunta de negocio\n- Definir KPIs\n- Evaluar el costo de adquirir datos, entrenar, inferir y de las predicciones erróneas",
+      "tip": "",
+      "source": "mlbg"
+    },
+    {
+      "id": "WAL-119",
+      "deck": "WAL",
+      "type": "concept",
+      "question": "¿Qué se define en ML problem framing?",
+      "answer": "Qué se observa y qué se predice (la label), cómo se vincula la métrica técnica con el resultado de negocio y si de verdad hace falta ML o alcanzan reglas simples. Conviene empezar con un modelo interpretable.",
+      "tip": "",
+      "source": "mlpf"
+    },
+    {
+      "id": "WAL-120",
+      "deck": "WAL",
+      "type": "list",
+      "question": "Best practices de negocio y costo del ML Lens",
+      "answer": "- Definir el ROI y el costo de oportunidad\n- Usar servicios gestionados para bajar el TCO\n- Analizar el tradeoff entre modelo custom y pre-entrenado; considerar AI services\n- Acordar el nivel de explicabilidad y revisar fairness",
+      "tip": "",
+      "source": "mlbp"
+    },
+    {
+      "id": "WAL-121",
+      "deck": "WAL",
+      "type": "concept",
+      "question": "GenAI Lens vs. ML Lens: ¿en qué se enfoca cada uno?",
+      "answer": "- ML Lens: el ciclo de vida de ML tradicional, desde el objetivo de negocio hasta el monitoreo\n- GenAI Lens: prompt engineering, selección de foundation models, RAG y los desafíos de gobernanza propios de la GenAI",
+      "tip": "",
+      "source": "mlmain"
+    },
+    {
+      "id": "RAI-122",
+      "deck": "RAI",
+      "type": "trap",
+      "question": "¿Cuáles son las 8 dimensiones de Responsible AI de AWS?",
+      "answer": "1. Fairness\n2. Explainability\n3. Privacy and security\n4. Safety\n5. Controllability\n6. Veracity and robustness\n7. Governance\n8. Transparency",
+      "tip": "Mnemónico: \"La FE PaSa por el Control, la Verdad, el Gobierno y la Transparencia\" (Fairness, Explainability, Privacy, Safety, Controllability, Veracity, Governance, Transparency).",
+      "source": "rai"
+    },
+    {
+      "id": "RAI-123",
+      "deck": "RAI",
+      "type": "concept",
+      "question": "Fairness y explainability: ¿qué significan y qué servicio ayuda?",
+      "answer": "- Fairness: considerar el impacto en distintos grupos de stakeholders\n- Explainability: entender y evaluar los outputs del sistema\nServicio: Amazon SageMaker Clarify detecta sesgo en la preparación de datos, después del entrenamiento y en el modelo desplegado, y ayuda a explicar predicciones.",
+      "tip": "",
+      "source": "rai"
+    },
+    {
+      "id": "RAI-124",
+      "deck": "RAI",
+      "type": "concept",
+      "question": "Privacy and security y safety: ¿qué significan y qué servicio ayuda?",
+      "answer": "- Privacy and security: obtener, usar y proteger los datos y modelos de forma apropiada\n- Safety: prevenir outputs dañinos y el mal uso\nServicio: Amazon Bedrock Guardrails filtra contenido dañino, bloquea temas y redacta PII.",
+      "tip": "",
+      "source": "rai"
+    },
+    {
+      "id": "RAI-125",
+      "deck": "RAI",
+      "type": "concept",
+      "question": "Controllability: ¿qué significa y con qué se implementa?",
+      "answer": "Tener mecanismos para monitorear y dirigir el comportamiento del sistema de AI. Ejemplos: SageMaker Model Monitor (alertas ante predicciones inexactas), revisión humana y feedback con SageMaker Ground Truth.",
+      "tip": "",
+      "source": "rai"
+    },
+    {
+      "id": "RAI-126",
+      "deck": "RAI",
+      "type": "concept",
+      "question": "Veracity and robustness: ¿qué significan y con qué se trabajan?",
+      "answer": "Lograr outputs correctos aun ante inputs inesperados o adversariales. Herramientas: Bedrock Guardrails con detección de hallucinations y Bedrock Model Evaluation.",
+      "tip": "En GenAI la veracity pesa más que en el ML tradicional.",
+      "source": "glrai"
+    },
+    {
+      "id": "RAI-127",
+      "deck": "RAI",
+      "type": "concept",
+      "question": "Governance y transparency: ¿qué significan y qué recursos hay?",
+      "answer": "- Governance: buenas prácticas en toda la cadena de suministro de AI. Recurso: SageMaker ML Governance (Model Cards).\n- Transparency: que los stakeholders puedan tomar decisiones informadas. Recurso: AWS AI Service Cards.",
+      "tip": "",
+      "source": "rai"
+    },
+    {
+      "id": "RAI-128",
+      "deck": "RAI",
+      "type": "concept",
+      "question": "¿Qué son las AWS AI Service Cards?",
+      "answer": "Documentación de transparencia de AWS sobre sus servicios de AI: casos de uso previstos, limitaciones, decisiones de diseño de responsible AI y buenas prácticas de despliegue.",
+      "tip": "Para documentar modelos PROPIOS se usan SageMaker Model Cards.",
+      "source": "rai"
+    },
+    {
+      "id": "RAI-129",
+      "deck": "RAI",
+      "type": "scenario",
+      "question": "Hay que elegir entre varios foundation models para un caso de uso. ¿Qué herramienta y qué criterio?",
+      "answer": "Amazon Bedrock Model Evaluation: comparar con métricas propias del caso (accuracy, robustness, toxicity), con evaluación automática o humana, considerando además costo y latencia.",
+      "tip": "",
+      "source": "rai"
+    },
+    {
+      "id": "RAI-130",
+      "deck": "RAI",
+      "type": "list",
+      "question": "¿Cuáles son los 3 principios del WA Responsible AI Lens?",
+      "answer": "- Responsible by design\n- Scope use cases narrowly: especificar el sistema trabajando hacia atrás desde el caso de uso\n- Follow the science",
+      "tip": "",
+      "source": "railens"
+    },
+    {
+      "id": "SRV-131",
+      "deck": "SRV",
+      "type": "concept",
+      "question": "Amazon Bedrock a nivel negocio",
+      "answer": "Acceso gestionado, con una sola API, a foundation models de varios proveedores, sin construir ni hospedar infraestructura. Se elige y adapta un FM (prompts, RAG con Knowledge Bases, fine-tuning) y se protege con Guardrails.",
+      "tip": "Se usa para consumir y adaptar FMs, no para entrenar desde cero.",
+      "source": "devto"
+    },
+    {
+      "id": "SRV-132",
+      "deck": "SRV",
+      "type": "concept",
+      "question": "Amazon SageMaker AI a nivel negocio",
+      "answer": "La plataforma para construir, entrenar y desplegar modelos propios. Conviene cuando la ventaja está en un modelo propio, hay equipo de ML y se necesita control total.",
+      "tip": "",
+      "source": "devto"
+    },
+    {
+      "id": "SRV-133",
+      "deck": "SRV",
+      "type": "concept",
+      "question": "Amazon Quick a nivel negocio",
+      "answer": "Un asistente de AI para el negocio, listo para usar, que trabaja sobre los datos de la empresa y respeta los permisos de cada usuario. Es una opción \"buy\" que además ofrece un camino aprobado frente al shadow AI.",
+      "tip": "",
+      "source": "devto"
+    },
+    {
+      "id": "SRV-134",
+      "deck": "SRV",
+      "type": "concept",
+      "question": "Amazon Bedrock AgentCore a nivel negocio",
+      "answer": "Lleva agentes a producción más rápido y a escala, con seguridad incorporada, sin rearquitecturar. Así la ingeniería se enfoca en lo que diferencia.",
+      "tip": "",
+      "source": "agentcore"
+    },
+    {
+      "id": "SRV-135",
+      "deck": "SRV",
+      "type": "concept",
+      "question": "Kiro, AgentCore y Quick: ¿cómo se complementan?",
+      "answer": "- Kiro: cómo se construyen y especifican los agentes y el software\n- AgentCore: cómo corren en producción\n- Quick: cómo llegan las capacidades a los usuarios de negocio",
+      "tip": "",
+      "source": "devto"
+    },
+    {
+      "id": "SRV-136",
+      "deck": "SRV",
+      "type": "concept",
+      "question": "AWS Marketplace en decisiones build-buy-partner",
+      "answer": "Permite comprar software, modelos y servicios de partners de terceros con facturación en la cuenta AWS. Acelera el \"buy/partner\" y ofrece herramientas aprobadas frente al shadow AI.",
+      "tip": "",
+      "source": "devto"
+    },
+    {
+      "id": "SRV-137",
+      "deck": "SRV",
+      "type": "concept",
+      "question": "Servicios de AI preentrenados (Comprehend, Textract, Transcribe, Rekognition): ¿cuándo?",
+      "answer": "Son la opción \"buy\" para capacidades no diferenciadoras: NLP, extracción de documentos, voz a texto y visión. No requieren expertise de ML y dan time-to-value rápido.",
+      "tip": "",
+      "source": "gen"
+    },
+    {
+      "id": "SRV-138",
+      "deck": "SRV",
+      "type": "scenario",
+      "question": "¿Servicio gestionado o modelo a medida?",
+      "answer": "- Gestionado (Bedrock, AI services, Quick): cuando se necesita velocidad, la capacidad no diferencia y faltan skills de ML\n- A medida (SageMaker AI): cuando el modelo propio es fuente de ventaja, hay requisitos específicos de control y existe el equipo",
+      "tip": "",
+      "source": "guia"
+    }
+  ]
+}

@@ -1,0 +1,533 @@
+{
+  "title": "AIB-C01 practice scenarios (unofficial, not real exam questions)",
+  "language": "es",
+  "questions": [
+    {
+      "id": "p01",
+      "deck": "D2",
+      "scenario": "Una aseguradora mediana quiere \"usar GenAI en toda la empresa\". El comité ejecutivo pide arrancar este trimestre, pero no hay casos de uso definidos ni métricas acordadas.",
+      "question": "¿Qué debería hacer PRIMERO el líder de la iniciativa?",
+      "select": 1,
+      "correct": [
+        0
+      ],
+      "options": [
+        {
+          "text": "Identificar los resultados de negocio buscados y priorizar casos de uso por valor, factibilidad y alineación estratégica.",
+          "explanation": "Correcta: parte del resultado y prioriza el portafolio antes de elegir tecnología."
+        },
+        {
+          "text": "Elegir un foundation model y lanzar un piloto en atención al cliente.",
+          "explanation": "Orden equivocado: elige la tecnología antes de definir el resultado."
+        },
+        {
+          "text": "Contratar un equipo de data scientists antes de definir el alcance.",
+          "explanation": "Inacción disfrazada: posterga la decisión y no conecta con un resultado."
+        },
+        {
+          "text": "Hacer fine-tuning de un modelo con el histórico de siniestros.",
+          "explanation": "Respuesta del ingeniero y sobredimensionada, sin caso de uso definido."
+        }
+      ],
+      "lesson": "Resultado, luego factibilidad, luego presupuesto."
+    },
+    {
+      "id": "p02",
+      "deck": "D2",
+      "scenario": "Un piloto de asistente para el área comercial lleva 8 meses. Los KPIs no mejoraron respecto del baseline y ya se invirtió mucho. El sponsor propone seguir para \"no perder lo invertido\".",
+      "question": "¿Cuál es la MEJOR recomendación?",
+      "select": 1,
+      "correct": [
+        2
+      ],
+      "options": [
+        {
+          "text": "Continuar seis meses más para recuperar la inversión.",
+          "explanation": "Sunk cost: lo ya gastado no justifica seguir."
+        },
+        {
+          "text": "Migrar el piloto a una plataforma de AI más avanzada.",
+          "explanation": "Cambiar de plataforma cambia la factura, no el resultado."
+        },
+        {
+          "text": "Pausar con un fix concreto y una fecha de revisión, o terminar y documentar lo aprendido.",
+          "explanation": "Correcta: cada piloto termina en escalar, pausar con fix y fecha, o terminar."
+        },
+        {
+          "text": "Extender el piloto a más unidades para conseguir más datos.",
+          "explanation": "Escalar antes de demostrar valor."
+        }
+      ],
+      "lesson": "Escalar, pausar con fecha o terminar. El sunk cost no cuenta."
+    },
+    {
+      "id": "p03",
+      "deck": "D2",
+      "scenario": "Una empresa logística necesita clasificar documentos de importación en tres meses. No tiene skills de ML internos y la clasificación no es una fuente de diferenciación.",
+      "question": "¿Qué enfoque es el MÁS apropiado?",
+      "select": 1,
+      "correct": [
+        3
+      ],
+      "options": [
+        {
+          "text": "Build: entrenar un modelo propio en Amazon SageMaker AI.",
+          "explanation": "Build conviene cuando la ventaja está en datos o lógica propios; aquí no diferencia y faltan skills."
+        },
+        {
+          "text": "Esperar a contratar un equipo de ML antes de empezar.",
+          "explanation": "Distractor clásico: \"esperar a contratar\"."
+        },
+        {
+          "text": "Cancelar la iniciativa hasta tener mayor madurez de AI.",
+          "explanation": "Inacción: cancelar sin alternativa."
+        },
+        {
+          "text": "Buy o partner: un servicio gestionado o una solución de un partner en AWS Marketplace.",
+          "explanation": "Correcta: velocidad, capacidad no diferenciadora y falta de expertise."
+        }
+      ],
+      "lesson": "Build para tus datos, buy para velocidad, partner para expertise que falta."
+    },
+    {
+      "id": "p04",
+      "deck": "D2",
+      "scenario": "Tras lanzar un asistente en el contact center, el equipo reporta que el tiempo medio de atención bajó 20%. El CFO no está convencido de que la mejora venga del asistente.",
+      "question": "¿Qué falta para que el resultado sea evidencia?",
+      "select": 1,
+      "correct": [
+        1
+      ],
+      "options": [
+        {
+          "text": "Mostrar que el sistema tuvo 99,9% de uptime.",
+          "explanation": "Mide infraestructura, no valor de negocio."
+        },
+        {
+          "text": "Un baseline medido antes del lanzamiento y atribución, por ejemplo con un grupo de control.",
+          "explanation": "Correcta: sin baseline ni atribución, la mejora es una afirmación."
+        },
+        {
+          "text": "Aumentar el presupuesto para ampliar el despliegue.",
+          "explanation": "No responde la pregunta: no aporta evidencia."
+        },
+        {
+          "text": "Cambiar a un modelo más grande para mejorar las respuestas.",
+          "explanation": "Respuesta técnica que no resuelve la medición."
+        }
+      ],
+      "lesson": "Baseline antes de lanzar, KPIs de negocio y atribución."
+    },
+    {
+      "id": "p05",
+      "deck": "D2",
+      "scenario": "Un piloto de GenAI tiene demanda incierta: puede quedar en 50 usuarios o crecer a 5.000. Finanzas pide controlar el costo desde el inicio.",
+      "question": "¿Qué recomendación de costo es la MÁS apropiada?",
+      "select": 1,
+      "correct": [
+        2
+      ],
+      "options": [
+        {
+          "text": "Comprar un Savings Plan a 3 años para obtener el menor precio.",
+          "explanation": "Savings Plans son para cargas estables, no para pilotos con demanda incierta."
+        },
+        {
+          "text": "Reservar capacidad dedicada para asegurar rendimiento.",
+          "explanation": "Compromete capacidad antes de conocer la demanda."
+        },
+        {
+          "text": "Usar precios por consumo, estimar con AWS Pricing Calculator, taggear y seguir el gasto en Cost Explorer; comprometer cuando la carga sea estable.",
+          "explanation": "Correcta: estima, mide el gasto real y compromete solo con carga estable."
+        },
+        {
+          "text": "No estimar costos hasta terminar el piloto.",
+          "explanation": "Inacción: el costo de inferencia crece con el uso."
+        }
+      ],
+      "lesson": "Pricing Calculator antes, Cost Explorer durante, Savings Plans con carga estable."
+    },
+    {
+      "id": "p06",
+      "deck": "D1",
+      "scenario": "Un asistente interno debe responder preguntas sobre políticas de RR. HH. que cambian todos los meses y citar el documento de origen.",
+      "question": "¿Qué técnica es la MÁS apropiada?",
+      "select": 1,
+      "correct": [
+        0
+      ],
+      "options": [
+        {
+          "text": "RAG sobre el repositorio de políticas, por ejemplo con Amazon Bedrock Knowledge Bases.",
+          "explanation": "Correcta: se actualiza la fuente sin modificar el modelo y se puede citar."
+        },
+        {
+          "text": "Fine-tuning mensual del modelo con las políticas nuevas.",
+          "explanation": "El fine-tuning sirve para tono o formato; con información que cambia obliga a reentrenar."
+        },
+        {
+          "text": "Entrenar un modelo propio con todas las políticas.",
+          "explanation": "Sobredimensionada y costosa."
+        },
+        {
+          "text": "Pegar todas las políticas en cada prompt.",
+          "explanation": "Choca con el límite de context window y sube el costo por token."
+        }
+      ],
+      "lesson": "Información que cambia: RAG. Tono o formato: fine-tuning."
+    },
+    {
+      "id": "p07",
+      "deck": "D1",
+      "scenario": "Un proceso valida el formato de facturas: la misma factura siempre debe producir el mismo resultado, y las reglas están documentadas.",
+      "question": "¿Qué recomendaría un estratega de negocio?",
+      "select": 1,
+      "correct": [
+        3
+      ],
+      "options": [
+        {
+          "text": "Un AI agent que revise cada factura.",
+          "explanation": "Sobredimensionada para un problema determinístico."
+        },
+        {
+          "text": "Fine-tuning de un modelo con facturas históricas.",
+          "explanation": "Respuesta técnica innecesaria."
+        },
+        {
+          "text": "Un modelo de ML entrenado con datos históricos.",
+          "explanation": "La AI no es la solución adecuada cuando las reglas alcanzan."
+        },
+        {
+          "text": "Automatización basada en reglas.",
+          "explanation": "Correcta: misma entrada, misma salida correcta; más barata, explicable y auditable."
+        }
+      ],
+      "lesson": "Rule test: si la misma entrada siempre da la misma salida correcta, usa reglas."
+    },
+    {
+      "id": "p08",
+      "deck": "D1",
+      "scenario": "Un asistente de ventas ya tiene buenos prompts, pero responde con un tono que no respeta la marca y a veces inventa precios que no están vigentes.",
+      "question": "¿Qué DOS acciones resuelven los problemas? (Select TWO)",
+      "select": 2,
+      "correct": [
+        1,
+        3
+      ],
+      "options": [
+        {
+          "text": "Entrenar un modelo desde cero.",
+          "explanation": "Sobredimensionada."
+        },
+        {
+          "text": "Fine-tuning con ejemplos del tono de marca.",
+          "explanation": "Correcta: el tono no se resolvió con prompts; corresponde fine-tuning."
+        },
+        {
+          "text": "Prohibir el uso del asistente hasta nuevo aviso.",
+          "explanation": "Inacción sin alternativa."
+        },
+        {
+          "text": "RAG sobre la lista de precios vigente.",
+          "explanation": "Correcta: los precios cambian y deben venir de una fuente confiable, lo que reduce hallucinations."
+        },
+        {
+          "text": "Usar un modelo más grande sin otros cambios.",
+          "explanation": "No resuelve ni el tono ni los datos desactualizados."
+        }
+      ],
+      "lesson": "Cada problema tiene su técnica: estilo con fine-tuning, datos que cambian con RAG."
+    },
+    {
+      "id": "p09",
+      "deck": "D3",
+      "scenario": "Un banco quiere un modelo que recomiende aprobar o rechazar créditos personales y planea lanzarlo en dos meses.",
+      "question": "¿Qué es lo MÁS apropiado antes de ponerlo en producción?",
+      "select": 1,
+      "correct": [
+        1
+      ],
+      "options": [
+        {
+          "text": "Lanzar y revisar las quejas de los clientes después.",
+          "explanation": "Gobernanza al final."
+        },
+        {
+          "text": "Clasificarlo como alto riesgo y exigir revisión humana, explainability, pruebas de fairness, monitoreo de bias drift y participación de legal y compliance.",
+          "explanation": "Correcta: alto impacto implica human-in-the-loop, explainability y fairness."
+        },
+        {
+          "text": "Priorizar la máxima precisión aunque el modelo no sea explicable.",
+          "explanation": "En alto riesgo no se sacrifica el principio de explainability."
+        },
+        {
+          "text": "Delegar la decisión al equipo técnico.",
+          "explanation": "La gobernanza es multidisciplinaria, no solo técnica."
+        }
+      ],
+      "lesson": "Alto impacto: human-in-the-loop, explainability, fairness y monitoreo continuo."
+    },
+    {
+      "id": "p10",
+      "deck": "D3",
+      "scenario": "Seguridad descubre que empleados pegan datos de clientes en chatbots públicos para redactar correos.",
+      "question": "¿Cuál es la MEJOR respuesta?",
+      "select": 1,
+      "correct": [
+        2
+      ],
+      "options": [
+        {
+          "text": "Bloquear todas las herramientas de AI en la red corporativa.",
+          "explanation": "Extremo: prohibir sin alternativa empuja el uso a canales menos visibles."
+        },
+        {
+          "text": "Sancionar a los empleados involucrados.",
+          "explanation": "Castigar no resuelve el shadow AI."
+        },
+        {
+          "text": "Clasificar las herramientas (approved, blocked, under evaluation), ofrecer una alternativa aprobada, publicar una política de uso y capacitar.",
+          "explanation": "Correcta: camino aprobado más gobernanza y formación."
+        },
+        {
+          "text": "Esperar a que haya un incidente para actuar.",
+          "explanation": "Inacción."
+        }
+      ],
+      "lesson": "Shadow AI: clasificar y dar un camino aprobado."
+    },
+    {
+      "id": "p11",
+      "deck": "D3",
+      "scenario": "Un proveedor de AI asegura que su solución es responsable y como prueba envía el enlace a su página de \"Responsible AI\".",
+      "question": "¿Qué debería pedir el equipo de compras?",
+      "select": 1,
+      "correct": [
+        0
+      ],
+      "options": [
+        {
+          "text": "Documentación de usos previstos y limitaciones, resultados de evaluaciones, auditorías o certificaciones como ISO/IEC 42001.",
+          "explanation": "Correcta: evidencia verificable."
+        },
+        {
+          "text": "Nada más: la página demuestra el compromiso del proveedor.",
+          "explanation": "Una página de marketing no es evidencia."
+        },
+        {
+          "text": "Un descuento mayor por volumen.",
+          "explanation": "No responde la pregunta."
+        },
+        {
+          "text": "La cantidad de clientes que usan la solución.",
+          "explanation": "Popularidad no es evidencia de responsible AI."
+        }
+      ],
+      "lesson": "Pide evidencia: service cards, evaluaciones, auditorías, ISO/IEC 42001."
+    },
+    {
+      "id": "p12",
+      "deck": "D3",
+      "scenario": "Un equipo planifica un asistente para pacientes. El plan agenda la revisión de responsible AI dos semanas antes del lanzamiento.",
+      "question": "¿Qué cambio es el MÁS apropiado?",
+      "select": 1,
+      "correct": [
+        3
+      ],
+      "options": [
+        {
+          "text": "Ninguno: dos semanas alcanzan para revisar.",
+          "explanation": "Gobernanza al final."
+        },
+        {
+          "text": "Moverla a después del lanzamiento para no retrasarlo.",
+          "explanation": "Empeora el problema."
+        },
+        {
+          "text": "Hacerla solo si el regulador lo exige.",
+          "explanation": "Responsible AI no es solo cumplimiento."
+        },
+        {
+          "text": "Integrar responsible AI desde la planificación (governance by design), con riesgos, controles y responsables definidos desde el inicio.",
+          "explanation": "Correcta: governance by design."
+        }
+      ],
+      "lesson": "Responsible AI desde el diseño."
+    },
+    {
+      "id": "p13",
+      "deck": "CAF",
+      "scenario": "Una organización tiene un caso de AI en producción en una unidad de negocio, con gobernanza definida. Las demás unidades recién desarrollan POCs.",
+      "question": "¿En qué fase del CAF-AI está la organización?",
+      "select": 1,
+      "correct": [
+        2
+      ],
+      "options": [
+        {
+          "text": "Envision.",
+          "explanation": "Hay POCs, pero la organización ya pasó la fase de identificar y priorizar oportunidades."
+        },
+        {
+          "text": "Align.",
+          "explanation": "Ya hay un caso priorizado, gobernanza definida y valor en producción."
+        },
+        {
+          "text": "Launch.",
+          "explanation": "Correcta: llevar pilotos de POC a producción y demostrar valor incremental es lo que logró una unidad."
+        },
+        {
+          "text": "Scale.",
+          "explanation": "Distractor típico: una unidad en producción no es valor amplio y sostenido en la organización."
+        }
+      ],
+      "lesson": "La fase de la organización no la define su iniciativa más avanzada."
+    },
+    {
+      "id": "p14",
+      "deck": "CAF",
+      "scenario": "Una empresa lleva un año haciendo POCs de AI en varias áreas. Ninguno llegó a producción y el directorio pide resultados.",
+      "question": "¿Qué sugiere el CAF-AI como siguiente paso?",
+      "select": 1,
+      "correct": [
+        1
+      ],
+      "options": [
+        {
+          "text": "Lanzar más POCs para encontrar el caso ganador.",
+          "explanation": "Alimenta el pilot purgatory."
+        },
+        {
+          "text": "Launch: llevar a producción los pilotos de mayor valor, con KPIs y gobernanza, y demostrar valor incremental.",
+          "explanation": "Correcta: de POC a producción."
+        },
+        {
+          "text": "Escalar todos los POCs a la vez.",
+          "explanation": "Escalar antes de demostrar valor; tampoco hay nada en producción."
+        },
+        {
+          "text": "Volver a Envision y empezar de cero.",
+          "explanation": "Descarta lo aprendido sin necesidad."
+        }
+      ],
+      "lesson": "Muchos POCs sin producción: Launch y después Scale."
+    },
+    {
+      "id": "p15",
+      "deck": "CAF",
+      "scenario": "En una empresa, los equipos de negocio y los técnicos no logran entenderse cuando discuten iniciativas de AI: usan términos distintos y expectativas distintas.",
+      "question": "¿Qué capacidad del CAF-AI aborda este problema?",
+      "select": 1,
+      "correct": [
+        0
+      ],
+      "options": [
+        {
+          "text": "ML Fluency.",
+          "explanation": "Correcta: capacidad nueva de la perspectiva People para construir un lenguaje y modelo mental compartidos."
+        },
+        {
+          "text": "Data Curation.",
+          "explanation": "Se trata de crear valor desde catálogos y productos de datos."
+        },
+        {
+          "text": "Platform Engineering.",
+          "explanation": "Capacidad técnica de la perspectiva Platform."
+        },
+        {
+          "text": "Threat Detection.",
+          "explanation": "Capacidad de la perspectiva Security."
+        }
+      ],
+      "lesson": "4 capacidades nuevas: Generative AI, ML Fluency, Responsible use of AI, AI Lifecycle Management y MLOps."
+    },
+    {
+      "id": "p16",
+      "deck": "D4",
+      "scenario": "El liderazgo está alineado y la infraestructura está lista, pero los datos están en silos entre unidades y su calidad es baja.",
+      "question": "¿Cómo se evalúa la readiness de la organización?",
+      "select": 1,
+      "correct": [
+        3
+      ],
+      "options": [
+        {
+          "text": "Alta, porque el promedio de las dimensiones es bueno.",
+          "explanation": "La readiness no es un promedio."
+        },
+        {
+          "text": "Suficiente para escalar a toda la empresa.",
+          "explanation": "Escalar sobre datos no preparados es un gap de factibilidad."
+        },
+        {
+          "text": "Se resuelve con un modelo más grande.",
+          "explanation": "Respuesta técnica que no corrige los datos."
+        },
+        {
+          "text": "La define la dimensión más débil: priorizar estrategia de datos, ownership y calidad antes de escalar.",
+          "explanation": "Correcta."
+        }
+      ],
+      "lesson": "Readiness: la dimensión más débil."
+    },
+    {
+      "id": "p17",
+      "deck": "D4",
+      "scenario": "Todas las iniciativas de AI pasan por el Center of Excellence y los proyectos esperan meses para empezar.",
+      "question": "¿Qué es lo MÁS apropiado?",
+      "select": 1,
+      "correct": [
+        1
+      ],
+      "options": [
+        {
+          "text": "Sumar más personas al CoE para que ejecute más rápido.",
+          "explanation": "Mantiene el cuello de botella."
+        },
+        {
+          "text": "Que el CoE pase a habilitar con estándares, plataformas y guardrails compartidos, y evolucionar a un modelo federado o hub-and-spoke.",
+          "explanation": "Correcta: el CoE habilita, no centraliza todo."
+        },
+        {
+          "text": "Eliminar el CoE y dejar que cada área haga lo que quiera.",
+          "explanation": "Extremo: se pierden estándares y gobernanza."
+        },
+        {
+          "text": "Congelar las nuevas iniciativas hasta terminar las actuales.",
+          "explanation": "Inacción."
+        }
+      ],
+      "lesson": "El CoE habilita; para escalar, federado o hub-and-spoke."
+    },
+    {
+      "id": "p18",
+      "deck": "D4",
+      "scenario": "Tras anunciar un programa de AI, los empleados de operaciones temen perder su trabajo y la adopción del piloto es baja.",
+      "question": "¿Qué debería hacer el liderazgo?",
+      "select": 1,
+      "correct": [
+        2
+      ],
+      "options": [
+        {
+          "text": "No comunicar nada hasta tener resultados.",
+          "explanation": "La falta de información aumenta la resistencia."
+        },
+        {
+          "text": "Hacer obligatorio el uso del asistente.",
+          "explanation": "Impone sin atender la causa."
+        },
+        {
+          "text": "Comunicar con transparencia plazos, expectativas e impacto en los roles, ofrecer upskilling y redefinir tareas hacia supervisar y colaborar con la AI.",
+          "explanation": "Correcta."
+        },
+        {
+          "text": "Tercerizar la operación para evitar el conflicto.",
+          "explanation": "No responde la pregunta."
+        }
+      ],
+      "lesson": "Comunicación transparente, upskilling y nuevos roles junto a la AI."
+    }
+  ]
+}

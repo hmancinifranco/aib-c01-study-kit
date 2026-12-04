@@ -1,0 +1,331 @@
+{
+  "paths": [
+    {
+      "id": "quick",
+      "title": "Ruta rápida con este kit",
+      "summary": "Tres días de estudio con las páginas visuales, las tarjetas y la práctica, más el día del examen.",
+      "effort": "3 días + día del examen",
+      "note": "",
+      "days": [
+        {
+          "id": "day1",
+          "title": "Día 1 · Entender el examen y los frameworks",
+          "goal": "Saber qué evalúa cada dominio y tener el mapa de CAF-AI, lenses y Responsible AI.",
+          "steps": [
+            {
+              "id": "d1-facts",
+              "title": "Leer el examen en una hoja",
+              "detail": "Formato, pesos por dominio, qué entra y qué no, y la mentalidad del estratega.",
+              "go": {
+                "view": "exam",
+                "label": "Ir a Día del examen"
+              }
+            },
+            {
+              "id": "d1-caf",
+              "title": "Recorrer CAF-AI",
+              "detail": "6 perspectivas, 4 capacidades nuevas, fases Envision, Align, Launch y Scale, y el flywheel.",
+              "go": {
+                "view": "frameworks",
+                "label": "Abrir CAF-AI"
+              }
+            },
+            {
+              "id": "d1-lens",
+              "title": "Recorrer lenses y Responsible AI",
+              "detail": "Ciclos de vida de GenAI y ML, escalera de personalización y las 8 dimensiones.",
+              "go": {
+                "view": "frameworks",
+                "label": "Abrir frameworks"
+              }
+            },
+            {
+              "id": "d1-d2",
+              "title": "Flashcards del Dominio 2",
+              "detail": "El de mayor peso (28%): casos de uso, build/buy/partner, KPIs, ROI y pilotos.",
+              "go": {
+                "view": "cards",
+                "label": "Estudiar D2",
+                "deck": "D2"
+              }
+            }
+          ]
+        },
+        {
+          "id": "day2",
+          "title": "Día 2 · Tarjetas y práctica",
+          "goal": "Dominar las tarjetas de los cuatro dominios y entrenar el descarte de distractores.",
+          "steps": [
+            {
+              "id": "d2-d1",
+              "title": "Flashcards del Dominio 1",
+              "detail": "AI, ML y GenAI, reglas o AI, agentes, RAG o fine-tuning.",
+              "go": {
+                "view": "cards",
+                "label": "Estudiar D1",
+                "deck": "D1"
+              }
+            },
+            {
+              "id": "d2-d3",
+              "title": "Flashcards del Dominio 3",
+              "detail": "Responsible AI, gobernanza, riesgos y human-in-the-loop.",
+              "go": {
+                "view": "cards",
+                "label": "Estudiar D3",
+                "deck": "D3"
+              }
+            },
+            {
+              "id": "d2-d4",
+              "title": "Flashcards del Dominio 4",
+              "detail": "Readiness, change management, CoE y escala.",
+              "go": {
+                "view": "cards",
+                "label": "Estudiar D4",
+                "deck": "D4"
+              }
+            },
+            {
+              "id": "d2-practice",
+              "title": "Resolver los 18 escenarios de práctica",
+              "detail": "Lee la explicación de cada distractor, también cuando aciertas.",
+              "go": {
+                "view": "practice",
+                "label": "Ir a Práctica"
+              }
+            }
+          ]
+        },
+        {
+          "id": "day3",
+          "title": "Día 3 · Validar que estás listo",
+          "goal": "Medirte con material oficial y cerrar las brechas.",
+          "steps": [
+            {
+              "id": "d3-pretest",
+              "title": "Rendir el Official Pretest de AWS Skill Builder",
+              "detail": "Como si fuera el examen: con tiempo y sin apuntes.",
+              "href": {
+                "url": "https://skillbuilder.aws/learn/4RWJPR43TB/official-pretest-aws-certified-ai-business-strategist-aibc01--english/95NK9BHSXT",
+                "label": "Abrir el Official Pretest"
+              }
+            },
+            {
+              "id": "d3-review",
+              "title": "Revisar las explicaciones del pretest",
+              "detail": "Entender por qué cada distractor es incorrecto enseña tanto como la respuesta correcta."
+            },
+            {
+              "id": "d3-wrong",
+              "title": "Repasar las tarjetas que fallaste o dudaste",
+              "detail": "Usa el orden \"Solo las que fallé o dudé\".",
+              "go": {
+                "view": "cards",
+                "label": "Repasar falladas"
+              }
+            },
+            {
+              "id": "d3-esl",
+              "title": "Pedir ESL +30 antes de reservar, si aplica",
+              "detail": "30 minutos más si el inglés no es tu lengua materna. Se pide una sola vez.",
+              "href": {
+                "url": "https://aws.amazon.com/certification/policies/before-testing/",
+                "label": "Ver la política oficial"
+              }
+            }
+          ]
+        },
+        {
+          "id": "day4",
+          "title": "Día del examen",
+          "goal": "Llegar descansado, con el método de lectura claro y la logística resuelta.",
+          "steps": [
+            {
+              "id": "d4-audio",
+              "title": "Escuchar los episodios 2 y 4",
+              "detail": "Estrategia y valor (el de mayor peso) y el checklist final.",
+              "go": {
+                "view": "exam",
+                "label": "Ir al podcast"
+              }
+            },
+            {
+              "id": "d4-rules",
+              "title": "Repasar las 20 reglas",
+              "detail": "Nada nuevo: solo las reglas y las trampas.",
+              "go": {
+                "view": "exam",
+                "label": "Ver las 20 reglas"
+              }
+            },
+            {
+              "id": "d4-id",
+              "title": "Preparar dos identificaciones",
+              "detail": "Test center: dos IDs; el nombre debe ser idéntico al de tu AWS Certification Account.",
+              "href": {
+                "url": "https://aws.amazon.com/certification/policies/during-testing/",
+                "label": "Ver requisitos de ID"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "official",
+      "title": "Ruta oficial: Exam Prep Plan de AWS Skill Builder",
+      "summary": "El plan de preparación oficial de AWS, organizado por dominio, con este kit como complemento para fijar y repasar.",
+      "effort": "A tu ritmo, por dominio",
+      "note": "Requiere una cuenta de AWS Skill Builder. Parte del contenido del plan puede requerir una suscripción paga.",
+      "days": [
+        {
+          "id": "op1",
+          "title": "Paso 1 · Diagnóstico",
+          "goal": "Entender el alcance del examen y medir desde dónde partes.",
+          "steps": [
+            {
+              "id": "op-enroll",
+              "title": "Inscribirte en el Exam Prep Plan oficial",
+              "detail": "Es el learning plan de AWS Skill Builder para AIB-C01, con material de revisión y práctica por dominio.",
+              "href": {
+                "url": "https://skillbuilder.aws/learning-plan/B8J6KKJ45C/exam-prep-plan--aws-certified-ai-business-strategist-aibc01--english/KQ8WMK8CTE",
+                "label": "Abrir el Exam Prep Plan"
+              }
+            },
+            {
+              "id": "op-guide",
+              "title": "Leer la guía oficial del examen",
+              "detail": "Dominios, tasks y qué queda fuera de scope.",
+              "href": {
+                "url": "https://docs.aws.amazon.com/aws-certification/latest/ai-business-strategist-01/ai-business-strategist-01.html",
+                "label": "Abrir la guía oficial"
+              }
+            },
+            {
+              "id": "op-pqs",
+              "title": "Hacer el Official Practice Question Set",
+              "detail": "20 preguntas para conocer el estilo del examen y detectar en qué dominios tienes brechas."
+            }
+          ]
+        },
+        {
+          "id": "op2",
+          "title": "Paso 2 · Estudiar por dominio",
+          "goal": "Recorrer el material de revisión del plan y fijar cada dominio con las tarjetas del kit.",
+          "steps": [
+            {
+              "id": "op-d1",
+              "title": "Dominio 1 en el plan y flashcards D1",
+              "detail": "AI, ML y GenAI, reglas o AI, agentes, RAG o fine-tuning.",
+              "go": {
+                "view": "cards",
+                "label": "Estudiar D1",
+                "deck": "D1"
+              }
+            },
+            {
+              "id": "op-d2",
+              "title": "Dominio 2 en el plan y flashcards D2",
+              "detail": "El de mayor peso (28%): casos de uso, build/buy/partner, KPIs, ROI y pilotos.",
+              "go": {
+                "view": "cards",
+                "label": "Estudiar D2",
+                "deck": "D2"
+              }
+            },
+            {
+              "id": "op-d3",
+              "title": "Dominio 3 en el plan y flashcards D3",
+              "detail": "Responsible AI, gobernanza, riesgos y human-in-the-loop.",
+              "go": {
+                "view": "cards",
+                "label": "Estudiar D3",
+                "deck": "D3"
+              }
+            },
+            {
+              "id": "op-d4",
+              "title": "Dominio 4 en el plan y flashcards D4",
+              "detail": "Readiness, change management, CoE y escala.",
+              "go": {
+                "view": "cards",
+                "label": "Estudiar D4",
+                "deck": "D4"
+              }
+            },
+            {
+              "id": "op-fw",
+              "title": "Repasar CAF-AI, lenses y Responsible AI",
+              "detail": "El examen los da por sabidos; el kit los resume en una sección.",
+              "go": {
+                "view": "frameworks",
+                "label": "Abrir frameworks"
+              }
+            }
+          ]
+        },
+        {
+          "id": "op3",
+          "title": "Paso 3 · Practicar",
+          "goal": "Entrenar el descarte de distractores con preguntas de escenario.",
+          "steps": [
+            {
+              "id": "op-gaps",
+              "title": "Reforzar con el plan los dominios donde fallaste",
+              "detail": "Usa los resultados del Practice Question Set para decidir dónde profundizar."
+            },
+            {
+              "id": "op-practice",
+              "title": "Resolver los 18 escenarios del kit",
+              "detail": "Lee la explicación de cada distractor, también cuando aciertas.",
+              "go": {
+                "view": "practice",
+                "label": "Ir a Práctica"
+              }
+            }
+          ]
+        },
+        {
+          "id": "op4",
+          "title": "Paso 4 · Validar y rendir",
+          "goal": "Medirte con el pretest oficial y llegar con la logística resuelta.",
+          "steps": [
+            {
+              "id": "op-pretest",
+              "title": "Rendir el Official Pretest",
+              "detail": "Como si fuera el examen: con tiempo y sin apuntes.",
+              "href": {
+                "url": "https://skillbuilder.aws/learn/4RWJPR43TB/official-pretest-aws-certified-ai-business-strategist-aibc01--english/95NK9BHSXT",
+                "label": "Abrir el Official Pretest"
+              }
+            },
+            {
+              "id": "op-review",
+              "title": "Repasar el pretest en modo revisión",
+              "detail": "Entender por qué cada distractor es incorrecto enseña tanto como la respuesta correcta."
+            },
+            {
+              "id": "op-esl",
+              "title": "Pedir ESL +30 antes de reservar, si aplica",
+              "detail": "30 minutos más si el inglés no es tu lengua materna. Se pide una sola vez.",
+              "href": {
+                "url": "https://aws.amazon.com/certification/policies/before-testing/",
+                "label": "Ver la política oficial"
+              }
+            },
+            {
+              "id": "op-day",
+              "title": "Día del examen: 20 reglas y podcast",
+              "detail": "Nada nuevo: método de lectura, reglas y episodios 2 y 4.",
+              "go": {
+                "view": "exam",
+                "label": "Ir a Día del examen"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
